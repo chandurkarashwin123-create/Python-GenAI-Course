@@ -114,6 +114,7 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | :--- | :--- | :--- | :--- | :--- |
 | 001 | [001_Virtual_Environment_Setup.ipynb](./01_Basic_Python/001_Virtual_Environment_Setup.ipynb) | Virtual Environment, `python -m venv`, `virtualenv`, `conda create -p`, Comparison & Errors | 20 Dec 2026 | ✅ Done |
 | 002 | [002_Syntax_and_Semantics.ipynb](./01_Basic_Python/002_Syntax_and_Semantics.ipynb) | Syntax & Semantics, Comments, Case Sensitivity, Indentation, Line Continuation, Dynamic Typing | 20 Dec 2026 | ✅ Done |
+| 003 | [003_Variables.ipynb](./01_Basic_Python/003_Variables.ipynb) | Variables, Naming Conventions, Basic Types (`int`, `float`, `str`, `bool`), Type Conversion, Dynamic Typing, `input()` Calculator | 20 Dec 2026 | ✅ Done |
 
 ---
 
@@ -146,4 +147,4 @@ pip install ipykernel
 
 | Date | Status | Topics Covered |
 | :--- | :---: | :--- |
-| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`: Comments, Case Sensitivity, Indentation, Dynamic Typing) |
+| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`: Naming, Types, Dynamic Typing, `input()` Calculator) |
