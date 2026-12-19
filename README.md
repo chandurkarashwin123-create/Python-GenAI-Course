@@ -8,7 +8,7 @@ Yeh repository **Generative AI & LangChain Ecosystem** ke poore course ka step-b
 
 ```mermaid
 flowchart TD
-    M1["1. Python Programming (Basics to Advanced) | Pending"] --> M2["2. Deep Learning for NLP (RNN, LSTM, GRU) | Pending"]
+    M1["1. Python Programming (Basics to Advanced) | 20 Dec 2026 – In Progress"] --> M2["2. Deep Learning for NLP (RNN, LSTM, GRU) | Pending"]
     M2 --> M3["3. Transformers, BERT & GenAI Basics | Pending"]
     M3 --> M4["4. LLMs & Inference (OpenAI, Llama 3, Gemma 2, Groq) | Pending"]
     M4 --> M5["5. LangChain Ecosystem (RAG, Vector DB, Agents) | Pending"]
@@ -112,7 +112,8 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 
 | # | Notebook File | Topics Covered | Date (Milestone) | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| 001 | [001_Virtual_Environment_Setup.ipynb](./01_Basic_Python/001_Virtual_Environment_Setup.ipynb) | Virtual Environment, `python -m venv`, `virtualenv`, `conda create -p`, Comparison & Errors | 20 Dec 2026 | 🔄 In Progress |
+| 001 | [001_Virtual_Environment_Setup.ipynb](./01_Basic_Python/001_Virtual_Environment_Setup.ipynb) | Virtual Environment, `python -m venv`, `virtualenv`, `conda create -p`, Comparison & Errors | 20 Dec 2026 | ✅ Done |
+| 002 | [002_Syntax_and_Semantics.ipynb](./01_Basic_Python/002_Syntax_and_Semantics.ipynb) | Syntax & Semantics, Comments, Case Sensitivity, Indentation, Line Continuation, Dynamic Typing | 20 Dec 2026 | ✅ Done |
 
 ---
 
@@ -145,4 +146,4 @@ pip install ipykernel
 
 | Date | Status | Topics Covered |
 | :--- | :---: | :--- |
-| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`: `venv`, `virtualenv`, `conda`, Errors & Summary) |
+| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`: Comments, Case Sensitivity, Indentation, Dynamic Typing) |
