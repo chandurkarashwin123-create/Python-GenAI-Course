@@ -1,0 +1,148 @@
+# Complete Generative AI & LangChain Course Roadmap
+
+Yeh repository **Generative AI & LangChain Ecosystem** ke poore course ka step-by-step roadmap aur study notes store karti hai — jisme **Python**, **Deep Learning for NLP**, **Transformers**, **LangChain**, **RAG**, **Fine-Tuning**, **Cloud Deployment (AWS & NVIDIA NIM)**, aur **Multi-Agent Systems (CrewAI)** ke saath **13+ End-to-End Projects** cover honge.
+
+---
+
+## Learning Flow (Course kaise aage badhega)
+
+```mermaid
+flowchart TD
+    M1["1. Python Programming (Basics to Advanced) | Pending"] --> M2["2. Deep Learning for NLP (RNN, LSTM, GRU) | Pending"]
+    M2 --> M3["3. Transformers, BERT & GenAI Basics | Pending"]
+    M3 --> M4["4. LLMs & Inference (OpenAI, Llama 3, Gemma 2, Groq) | Pending"]
+    M4 --> M5["5. LangChain Ecosystem (RAG, Vector DB, Agents) | Pending"]
+    M5 --> M6["6. UI & Free Deployment (Streamlit) | Pending"]
+    M6 --> M7["7. LLM Fine-Tuning (Quantization, LoRA, QLoRA) | Pending"]
+    M7 --> M8["8. Cloud GenAI & Multi-Agents (AWS, NVIDIA NIM, CrewAI) | Pending"]
+```
+
+---
+
+## Detailed Course Roadmap (Module-by-Module)
+
+### Module 1: Python Programming (Basics to Advanced)
+AI aur LLMs shuru karne se pehle Python ki strong foundation banana (beginner se advanced level tak):
+- **Core Python:** Setup, Syntax, Variables, Control Flow, Functions, File Operations, aur OOP (Inheritance, etc.)
+- **Data Libraries:** `NumPy`, `Pandas`
+
+---
+
+### Module 2: Deep Learning for NLP (LLMs se pehle ki Foundation)
+LLMs aur multimodal models samajhne se pehle NLP ke core architectures, math intuition aur interview concepts seekhna:
+- **RNN (Recurrent Neural Networks):** Theoretical + practical intuition, aur purane RNN ki limitations
+- **LSTM & GRU:** Pichhle variant ki problems solve karne ke liye LSTM aur GRU kaise aaye
+- **Bidirectional RNN:** Dono directions se context samajhna
+- **Encoder–Decoder Architecture:** Poori mathematical intuition (interviews ke liye bahut important)
+- **Attention Mechanism:** Sequence models ki bottleneck problem kaise solve hoti hai
+
+---
+
+### Module 3: Transformers, BERT & GenAI Basics
+Modern LLMs ke core building blocks aur Generative AI ki samajh:
+- **Transformers & BERT:** Self-attention aur modern language architectures ki foundation
+- **Generative AI Basics:** Generative AI kya hai aur isse kya-kya real-world problems solve ki ja sakti hain
+
+---
+
+### Module 4: LLMs & Fast Inference (Paid + Open-Source)
+Dono tarah ke (**Paid** aur **Open-Source**) models ke saath kaam karna:
+- **Paid / Proprietary Models:** OpenAI (`GPT-4`, `GPT-4 Turbo`, `OpenAI Embeddings`)
+- **Open-Source Models:**
+  - Google: `Gemma` / `Gemma 2`
+  - Meta: `Llama 3` & `CodeLlama` (Code Assistant banane ke liye)
+  - `Mistral` & `Hugging Face` ecosystem (open-source aur hosted models)
+- **Fast Inference:** `Groq` **LPU Inference Engine** (yeh kya hai aur GPUs se fast kaise kaam karta hai)
+
+---
+
+### Module 5: LangChain Ecosystem & Real-World Applications
+LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangChain Tools) ki madad se real-world AI apps banana:
+- **Core Concepts:** Chains, Prompts, Chatbots with Chat Message History, Vector Databases, aur Retrieval
+- **Real Projects & Agents:**
+  - **RAG (Retrieval-Augmented Generation)** Applications
+  - **AI Search Engine**
+  - **Text Summarization** Applications
+  - **AI Agents** (jaise **Chat with SQL Database** — text ke through database se baat karna)
+
+---
+
+### Module 6: UI & Free Deployment
+- **Streamlit** framework se clean aur interactive GenAI web apps banana
+- Sirf **free resources** ka use karke applications ko deploy karna (koi paid deployment nahi)
+
+---
+
+### Module 7: Open-Source LLMs ki Fine-Tuning (Google Colab)
+**Google Colab** ke free resources par open-source LLMs ko customize aur fine-tune karna:
+- **Quantization** (kam memory/GPU mein bade models chalana)
+- **LoRA & QLoRA** techniques se open-source LLMs ko fine-tune karne ka hands-on experience
+
+---
+
+### Module 8: Cloud GenAI & Multi-Agents (AWS, NVIDIA NIM, CrewAI)
+- **AWS GenAI Stack:**
+  - **AWS Bedrock** (hosted open-source aur foundation models)
+  - **AWS Lambda** & **API Gateway** (serverless GenAI APIs aur end-to-end projects)
+  - **AWS SageMaker** (models ko deploy karna)
+- **NVIDIA NIM:**
+  - Cloud par hosted open-source models aur **LangChain** ke saath end-to-end projects banana
+- **Multi-Agent Systems (CrewAI):**
+  - **CrewAI** framework (apna independent framework, bina LangChain ke) se multi-agent AI applications banana, jahan ek se zyada AI agents milkar complex problems solve karte hain
+
+---
+
+## Tech Stack Ek Nazar Mein
+
+| Category | Tools / Models / Frameworks |
+| :--- | :--- |
+| **Language & Data** | Python 3.12, Conda, NumPy, Pandas, Jupyter |
+| **DL & NLP** | RNN, LSTM, GRU, Bi-RNN, Encoder–Decoder, Attention, Transformers, BERT |
+| **LLMs & Platforms** | OpenAI (GPT-4 / Turbo, Embeddings), Gemma 2, Llama 3, CodeLlama, Mistral, Hugging Face, Groq (LPU) |
+| **GenAI Frameworks** | LangChain (`langchain-core`, `langchain-community`, Tools), CrewAI |
+| **UI & Deployment** | Streamlit, Free Hosting Resources |
+| **Fine-Tuning** | Google Colab, Quantization, LoRA, QLoRA |
+| **Cloud & Infra** | AWS Bedrock, AWS Lambda, API Gateway, AWS SageMaker, NVIDIA NIM |
+
+---
+
+## Progress Table
+
+**`01_Basic_Python/`:**
+
+| # | Notebook File | Topics Covered | Date (Milestone) | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 001 | [001_Virtual_Environment_Setup.ipynb](./01_Basic_Python/001_Virtual_Environment_Setup.ipynb) | Virtual Environment, `python -m venv`, `virtualenv`, `conda create -p`, Comparison & Errors | 20 Dec 2026 | 🔄 In Progress |
+
+---
+
+## Local Environment Setup (Apne Laptop par Chalane ke liye)
+
+```powershell
+# 1. Conda environment banayein aur activate karein (Python 3.12)
+conda create -p venv python=3.12 -y
+conda activate .\venv
+
+# 2. Jupyter Notebook kernel support install karein
+pip install ipykernel
+```
+
+---
+
+## Daily Study Tracker
+
+**Total Study Days:** `1` &nbsp;|&nbsp; **Missed Days:** `0` &nbsp;|&nbsp; **Current Streak:** `1 Day`
+
+`🟢 Done` &nbsp; `🔵 Active` &nbsp; `🔴 Missed` &nbsp; `⚪ Upcoming`
+
+### Weekly View — Dec 2026 (Week 3)
+
+| Mon 14 | Tue 15 | Wed 16 | Thu 17 | Fri 18 | Sat 19 | Sun 20 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ⚪ — | ⚪ — | ⚪ — | ⚪ — | ⚪ — | ⚪ — | 🟢 Done |
+
+### Daily Log
+
+| Date | Status | Topics Covered |
+| :--- | :---: | :--- |
+| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`: `venv`, `virtualenv`, `conda`, Errors & Summary) |
