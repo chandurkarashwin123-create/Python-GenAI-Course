@@ -118,6 +118,12 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | 004 | [004_Data_Types.ipynb](./01_Basic_Python/004_Data_Types.ipynb) | Data Types Intro, `int`, `float`, `str` & Methods, `bool`, String + Int Typecasting Fix | 20 Dec 2026 | ✅ Done |
 | 005 | [005_Operators.ipynb](./01_Basic_Python/005_Operators.ipynb) | Arithmetic (`+`, `-`, `*`, `/`, `//`, `%`, `**`), Comparison (`==`, `!=`, `>`, `<`, `>=`, `<=`), Logical (`and`, `or`, `not`), Simple Calculator | 20 Dec 2026 | ✅ Done |
 
+**`02_Python_Control_Flow/`:**
+
+| # | Notebook File | Topics Covered | Date (Milestone) | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 006 | [006_Conditional_Statements.ipynb](./02_Python_Control_Flow/006_Conditional_Statements.ipynb) | `if`, `if-else`, `if-elif-else`, Nested Conditionals, Table Creator, Calculator & Ticket Price | 20 Dec 2026 | ✅ Done |
+
 ---
 
 ## Local Environment Setup (Apne Laptop par Chalane ke liye)
@@ -149,4 +155,4 @@ pip install ipykernel
 
 | Date | Status | Topics Covered |
 | :--- | :---: | :--- |
-| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`), Operators (`005`: Arithmetic, Comparison, Logical, Calculator) |
+| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`), Operators (`005`), Conditional Statements (`006`: `if`, `elif`, `else`, Nested) |
