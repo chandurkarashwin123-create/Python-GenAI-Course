@@ -123,6 +123,7 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | # | Notebook File | Topics Covered | Date (Milestone) | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | 006 | [006_Conditional_Statements.ipynb](./02_Python_Control_Flow/006_Conditional_Statements.ipynb) | `if`, `if-else`, `if-elif-else`, Nested Conditionals, Table Creator, Calculator & Ticket Price | 20 Dec 2026 | ✅ Done |
+| 007 | [007_Loops.ipynb](./02_Python_Control_Flow/007_Loops.ipynb) | `for` Loop & `range()`, String Loop, `while` Loop, `break`/`continue`/`pass`, Nested Loops, Sum & Prime Numbers | 20 Dec 2026 | ✅ Done |
 
 ---
 
@@ -155,4 +156,4 @@ pip install ipykernel
 
 | Date | Status | Topics Covered |
 | :--- | :---: | :--- |
-| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`), Operators (`005`), Conditional Statements (`006`: `if`, `elif`, `else`, Nested) |
+| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`), Operators (`005`), Conditional Statements (`006`), Loops (`007`: `for`, `while`, `break`/`continue`/`pass`, Nested) |
