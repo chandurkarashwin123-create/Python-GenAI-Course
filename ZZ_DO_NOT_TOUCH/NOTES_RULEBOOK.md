@@ -1,8 +1,8 @@
-# Notes Banane ki Rulebook — v2.1 (Course Standards & Workflow)
+# Notes Banane ki Rulebook — v2.3 (Course Standards & Workflow)
 
 > 🔒 **Yeh file `ZZ_DO_NOT_TOUCH/` folder mein hai. AI isse (ya is folder ki kisi bhi file ya `AGENTS.md` ko) kabhi edit nahi karega — sirf tab, jab user ke message mein exact phrase `RULEBOOK UNLOCK` likha ho.**
 
-> **Last updated:** 20 Dec 2026 | **Repo:** `GenAiCourse` | **Student:** Ashwin (Python bilkul zero se seekh raha hai, English kamzor hai)
+> **Last updated:** 20 Dec 2026 (v2.3) | **Repo:** `GenAiCourse` | **Student:** Ashwin (Python bilkul zero se seekh raha hai, English kamzor hai)
 
 Yeh rulebook batati hai ki is repo mein **har notebook (`.ipynb`) aur har note kaise banega**. Isme **MUST** = zaroor karna, **NEVER** = bilkul nahi karna.
 
@@ -12,15 +12,17 @@ Yeh rulebook batati hai ki is repo mein **har notebook (`.ipynb`) aur har note k
 
 **Kaam shuru karne se pehle yeh poori file padhni hai — bina padhe ek bhi cell ya file mat likhna.**
 
-1. **Reply ki pehli line (proof):** `📖 Rulebook v2.1 padh liya | Kaam: <1 line mein> | Target file: <path>`
-2. **Sirf Target File:** Jis file par kaam bola gaya, sirf wahi file badlegi. Doosri notebook ko **NEVER** touch karna. (Ek hi exception: `README.md`, section 7.)
+> ⚠️ **Yeh har reply par lagu hai, sirf pehle message par nahi.** Har naye message par (naya topic, chhota sudhaar, README — kuch bhi) pehle section 0, 2, 3, 8, 9 **dobara padho**, chaahe baat-cheet kitni bhi lambi ho gayi ho. Pichhli reply ki yaad par bharosa **NEVER**. Pehle topic par jo quality thi, 10wen topic par bhi wahi chahiye.
+
+1. **Reply ki pehli line (proof) — HAR reply mein:** `📖 Rulebook v2.3 padh liya | Kaam: <1 line mein> | Target file: <path>`
+2. **Sirf Target File:** Jis file par kaam bola gaya, sirf wahi file badlegi. Doosri notebook ko **NEVER** touch karna. (Exceptions: `README.md` section 7 ke hisaab se, aur nayi script ko `Scripts/NNN.txt` mein move karna.)
 3. **Jitna Bola Utna Hi:** User jo topic bole sirf wahi likho. Aage ke topics, Common Errors, Summary — **jab tak user na bole, mat likho.**
-4. **Template se Shuru:** Nayi notebook hamesha `ZZ_DO_NOT_TOUCH/Template/Notebook_Template.ipynb` ki copy se banao (khali structure wahin se aata hai).
+4. **Template se Shuru (chupchap):** Nayi notebook `ZZ_DO_NOT_TOUCH/Template/Notebook_Template.ipynb` ki copy se banao. Yeh **andar ki process** hai — user ko bataana **NEVER** ("template se banayenge", "checker chalaya" jaise process wale msg nahi). Reply mein sirf kaam ka result dikhao.
 5. **Script ko Saaf Karke Padho:** Hindi subtitle script machine-translate hoti hai — usme galat words, "uh/um", aur toote hue sentences hote hain. Seedha copy-paste **NEVER** (section 2.7).
 6. **Sirf Hinglish (Roman Script):** Notes mein **Devanagari (हिंदी) akshar NEVER**. Hinglish matlab Hindi bhasha, English akshar mein.
 7. **Pehle Jo Seekha Wahi Use Karo:** Example mein aisi cheez mat daalo jo abhi tak kisi notebook mein sikhayi nahi gayi (ya to 1 line mein samjhao).
 8. **Har Code ka Kaam + Flow Samjhao:** Student ko Python nahi aati. Code dikha kar chhod dena **NEVER**.
-9. **Kaam ke Baad Checker Chalao:** `python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py "<notebook path>"` — jab tak **0 Errors** na aaye, kaam complete mat bolo.
+9. **Kaam ke Baad Checker Chalao (HAR baar):** `python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py --wip "<notebook path>"` (notebook adhuri hai to `--wip`; poori hone par bina `--wip` ke). **0 Errors** aane tak kaam complete mat bolo. Checker ki ⚠️ warnings bhi padho aur theek karo.
 10. **Rules Locked Hain:** `ZZ_DO_NOT_TOUCH/` aur `AGENTS.md` ko edit **NEVER** (jab tak user `RULEBOOK UNLOCK` na likhe). Rule badalne ka suggestion ho to reply mein batao, file mat badlo.
 11. **Agar rule aur user ka message alag ho:** User ka current message jeetega — lekin reply mein 1 line bata do ki kaunsa rule skip hua.
 
@@ -28,26 +30,45 @@ Yeh rulebook batati hai ki is repo mein **har notebook (`.ipynb`) aur har note k
 
 ## 1. Kaam Karne ka Workflow (Step-by-Step)
 
-### Step 1 — Nayi file + Video Script milti hai
-- Script **poori** padho aur saaf karo (section 2.7).
-- Notebook mein abhi **kuch mat likho**. Reply mein sirf yeh do:
-  1. **Video kis baare mein hai** (2–3 line, Hinglish).
-  2. **Topic list** (numbered) — jis order mein padhaya jayega, aur har topic ke saamne 1 line.
-  3. Last line: **"Pehla topic kaunsa likhun?"** — phir **ruk jao**.
-- Agar script mein koi cheez unclear / galat translate lagi, to uska list bhi do ("Yeh word shayad `tuple` hai, confirm karo").
+### Step 1 — Nayi Script milti hai (jaise: `new script: script.txt, folder 01_Basic_Python`)
+**Bina poochhe, ek saath yeh sab karo:**
+1. Script **poori** padho aur saaf karo (section 2.7).
+2. **File ka naam khud tay karo:** saare course folders ki sabse badi `NNN` + 1, aur video ke title se `Title_Case` (jaise `004_Data_Types.ipynb`). User ke diye folder mein banao (folder na ho to `NN_Title_Case` naam se banao).
+3. **Notebook banao** (template ki copy se) aur usme **sirf first cell** rakho: `# Title` + 2–3 line Intro + `**Outline:**` (script ke topics, bina number ke bullets, last mein `Common Errors & Solutions` aur `Quick Revision Summary`). Template ke baaki placeholder cells **hata do** — notebook mein `<...>` wala koi text nahi bachna chahiye.
+4. **Script ko move karo:** agar script repo ke root par (ya kahin aur) padi hai to `<folder>/Scripts/NNN.txt` mein **move** karo (root saaf rahe). Reply mein 1 line bata do.
+5. Checker chalao: `--wip` → 0 Errors.
+
+**Reply mein sirf yeh (process ke baare mein kuch nahi):**
+```
+📖 Rulebook v2.3 padh liya | Kaam: ... | Target file: <folder>/NNN_Title.ipynb
+
+🎬 Video kis baare mein hai: <2–3 line Hinglish>
+📋 Topic list: <numbered, har topic ke saamne 1 line>
+📄 File ban gayi: <path> (Title + Intro + Outline add) | Script: <Scripts/NNN.txt>
+⚠️ Script ki galtiyan (confirm karein): <sirf agar koi ho>
+
+Pehla topic kaunsa likhun?
+```
+Phir **ruk jao** — topic ka content tab tak nahi jab tak user na bole.
 
 ### Step 2 — User ek-ek topic batata hai
-- File pehli baar bani ho to **pehle first cell** (Title + Intro + Outline) banao, phir wohi topic.
+- **Har topic se pehle** `ZZ_DO_NOT_TOUCH/Template/Notebook_Template.ipynb` ke topic wale cells (Section + Point) ka pattern dekho aur **wahi pattern** follow karo — chaahe yeh 1st topic ho ya 10th.
 - Sirf wahi topic add/update karo. Naya topic **hamesha Common Errors section ke upar** jaata hai (agar woh sections ban chuke hon).
-- Har topic ke baad reply mein: **kya add kiya**, **kaun si file touch hui**, **checker ka result**.
+- Har topic ke baad: checker `--wip` chalao, ⚠️ warnings bhi theek karo, aur reply mein section 8 ka format do.
+- Jo Outline mein pehle se likha hai wahi topic likh rahe ho to Outline mat badlo; topic naya/alag hai to Outline mein bullet jodo ya badlo (Outline hamesha sach batayega).
 
 ### Step 3 — User bole "ab errors / summary / practice add karo"
 - Tab hi last sections banao (section 3.4, 3.5, 3.6).
+- **Jaise hi `Common Errors & Solutions` aur `Quick Revision Summary` dono ban jayein → Step 4 apne aap (bina poochhe) chalao.** Sirf ek add hua ho to Step 4 mat chalao.
 
-### Step 4 — Notebook complete hone par
-- Outline ko actual headings se **sync** karo (section 3.1).
-- `README.md` update karo (section 7). Reply mein bata do ki README mein kya badla.
-- User ko yaad dilao: **"Run All karke save karo, phir Git push."**
+### Step 4 — Notebook complete hone par (AUTOMATIC — user ko bataana/poochna nahi padega)
+Yeh sab **ek saath, bina poochhe** karo:
+1. Outline ko actual headings se **sync** karo (section 3.1) — bullets ki ginti = sections ki ginti.
+2. Checker **bina `--wip`** chalao → **0 Errors** chahiye. Errors hon to pehle theek karo; **tab tak README mein `✅ Done` mat likho.**
+3. `README.md` update karo (section 7): is notebook ki row `✅ Done`, Date/milestone, Topics Covered, aur **Daily Study Tracker** (section 7.2) — aaj ki date ke saath.
+4. `python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py --readme` chalao → 0 Errors (ginti match honi chahiye).
+5. Phir **Completion Message** (section 8.1) dikhao. Reply mein yeh bhi likho: **Run All karke save karo, phir Git par bhejna hai.**
+- ⛔ `git commit` / `git push` AI **khud kabhi nahi karega** — sirf commands aur commit message suggest karega. Bhejna user ka faisla hai.
 
 ---
 
@@ -128,7 +149,9 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 - Common Errors & Solutions
 - Quick Revision Summary
 ```
-- **Outline mein ek bullet = ek `##` section**, wahi order, wahi naam. Aakhir mein `Common Errors & Solutions` aur `Quick Revision Summary` **hamesha** likhe hon.
+- **Outline bullets bina number ke** (`- Topic`, `- 1. Topic` **NEVER**) — numbering `## N.` headings se hoti hai.
+- **Outline mein ek bullet = ek `##` section**, wahi order, wahi naam (ek bullet mein do topics mat jodo). Aakhir mein `Common Errors & Solutions` aur `Quick Revision Summary` **hamesha** likhe hon (file banate hi).
+- **Kaam ke dauran Outline aage ke topics bhi dikha sakta hai** (planned topics). Notebook complete hone par Outline **actual headings se sync** hona chahiye.
 - Is cell mein **koi topic ka content nahi** (sirf Title + Intro + Outline). Aakhir mein `---` **nahi** lagana — agla topic cell khud `---` se shuru hota hai (warna double line dikhti hai).
 
 ### 3.2 Topic Sections
@@ -180,7 +203,7 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 - **Run All + Save:** Commit se pehle notebook ko **Run All karke save** karo, taaki GitHub par outputs dikhein. (AI ko output generate na ho sake to expected output comment mein likhe aur user ko Run All yaad dilaye.)
 - **Kernel:** Nayi file par pehli baar `Select Kernel → Python Environments → venv (Python 3.12)`.
 - **Checker (zaroor):** `python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py "01_Python Basic/008_Lists.ipynb"` — `❌` = rule toota (fix zaroori), `⚠️` = suggestion.
-  Saari files ek saath: `python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py --all` | README bhi check: `--readme`.
+  **Kaam ke dauran (notebook adhuri):** `--wip` flag lagao. **Notebook complete:** bina `--wip`. Saari files ek saath: `--all` | README bhi check: `--readme`.
 
 ---
 
@@ -203,14 +226,14 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 
 ## 7. README.md Update Rules
 
-**Kab update karna hai:** nayi **file/folder** banne par, ya kisi notebook ke **Done** hone par — aur user ke **Date/Status** batane par. Baaki notebooks ko **NEVER** touch kiye bina.
+**Kab update karna hai:** nayi **file/folder** banne par, aur jab notebook mein `Common Errors & Solutions` + `Quick Revision Summary` **dono** ban jayein (Step 4 — tab README **khud, bina poochhe** update hota hai). Baaki notebooks ki rows ko **NEVER** touch karna.
 
 ### 7.1 Progress Table
 - Har folder ki apni table; columns: `# | Notebook File | Topics Covered | Date (Milestone) | Status`.
 - `#` = notebook number (`008`). File link format: `[008_Lists.ipynb](./02_Data%20Structure/008_Lists.ipynb)` (**space ki jagah `%20`**).
 - **Topics Covered:** actual notebook ke headings se (guess nahi), important terms `backticks` mein.
 - **Date (Milestone):** `19 Dec 2026`, kai din lage to `16–19 Dec 2026`. Aaj ki date **system date** se lo (IST) — andaza mat lagao.
-- **Status:** `🔄 In Progress` jab tak notebook ban rahi hai; `✅ Done` **sirf jab user bole** ki complete hai.
+- **Status:** `🔄 In Progress` jab tak notebook ban rahi hai. `✅ Done` **tab (aur sirf tab)** jab: (1) `Common Errors & Solutions` aur `Quick Revision Summary` dono notebook mein hon, aur (2) checker (bina `--wip`) 0 Errors de. Sirf ek section ban-ne par Done **NEVER**. Optional `Practice Time` Done ko nahi rokta.
 
 ### 7.2 Daily Study Tracker (Hisaab Pakka Rakho)
 - **Daily Log:** ek date = ek row: `` `19-Dec-26` (Sat) `` | 🟢/🔴 | us din ke topics (notebook number ke saath).
@@ -218,7 +241,8 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 - **Total Study Days** = 🟢 rows ki ginti. **Missed Days** = 🔴 rows ki ginti.
 - **Current Streak** = Daily Log ke **aakhir se lagataar 🟢 din** (🔴 aate hi wahin ruk jao).
 - **Weekly View:** Mon–Sun ki 1 row, current week ki. 🟢 done, 🔴 missed, 🔵 Active (aaj, kaam chal raha), ⚪ baaki. Naya week shuru ho to heading `Week N` badlo aur nayi table.
-- Counts update karke `python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py --readme` chalao — woh tumhari ginti match karta hai ya nahi.
+- **Step 4 mein Daily Tracker aise update karo:** (a) aaj ki date (system date, IST) ki row ho to usme is notebook ka number/topics jodo, nahi ho to nayi `🟢` row banao; (b) pichhli last row aur aaj ke beech ke din bina row ke hon to unki `🔴 Missed` rows banao (reply mein batao); (c) Total / Missed / Streak formulas se dobara gino; (d) Weekly View mein aaj ka box `🟢` karo; (e) Date (Milestone) mein notebook ki shuruaat ki date se aaj tak (`16–19 Dec 2026`, ek din ho to `19 Dec 2026`).
+- Counts update karke `python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py --readme` chalao — woh tumhari ginti match karta hai ya nahi. **0 Errors** chahiye.
 
 ### 7.3 Roadmap
 - **Learning Flow (mermaid)** ke har node ka `Date – Status` (In Progress / Pending / Done) badlo jab module ka status badle.
@@ -229,15 +253,37 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 ## 8. Reply ka Format (Har Kaam ke Baad)
 
 ```
-📖 Rulebook v2.1 padh liya | Kaam: ... | Target file: ...
+📖 Rulebook v2.3 padh liya | Kaam: ... | Target file: ...
 
 ✅ Kya add kiya: <topic/cells ki list>
 📁 Touch hui files: <sirf yeh>
 🧪 Checker: 0 Errors, N Warnings
+☑️ Self-check: Pair rule ✔ | Cell akela chalta hai ✔ | Hard terms ✔ | Kahani real-life ✔ | Sirf Hinglish ✔ | Pehle seekha wahi use ✔
 📝 Notes: <script mein kya galat translate tha, 💡 Bonus, jo skip hua>
 ➡️ Agla kadam: <ek line — jaise "Agla topic bolo?">
 ```
+**Is format mein process ki baatein (template, checker command, rulebook padhna) nahi likhni** — sirf upar wali lines.
 Aur topic ka **Flow / code ka kaam** reply mein bhi 3–5 line mein samjhao (student ko samajhna zaroori hai, sirf file bharna nahi).
+
+---
+
+### 8.1 Completion Message (Step 4 ke baad — yeh format zaroor)
+
+```
+📖 Rulebook v2.3 padh liya | Kaam: Notes complete | Target file: <path>
+
+🎉 Notes ban gayi: <folder>/NNN_Title.ipynb
+   ✔ Common Errors & Solutions aur Quick Revision Summary add ho gaye
+📝 README update: NNN ✅ Done | Daily Tracker → Total <N> | Missed <M> | Streak <S>
+🧪 Checker: Notebook 0 Errors | README 0 Errors
+
+👉 Ab Git par bhejein? Pehle notebook ko Run All karke Save karo, phir terminal mein:
+   git add .
+   git commit -m "Add NNN_Title notes (<Module/Folder>)"
+   git push
+   Bolo "git push karo" to main bhej dunga — warna aap khud bhej sakte ho.
+```
+- `git commit/push` user ke "haan / git push karo" ke baad hi chalana hai, usse pehle kabhi nahi.
 
 ---
 
@@ -269,26 +315,32 @@ Aur topic ka **Flow / code ka kaam** reply mein bhi 3–5 line mein samjhao (stu
 | Kahani mein code ki cheezein mix (books, tiffin, numbers) | Kahani sirf real-life, connection alag bullet mein |
 | Doosri notebook "sudhaar" dena | Sirf target file |
 | Script ka Hindi translation copy | Asli English terms, saaf Hinglish |
-| README mein `Done` khud likh dena | User bole tabhi `✅ Done` |
+| README mein `Done` jaldi likh dena (sirf ek last section ban-ne par) | `Done` tabhi jab Common Errors + Quick Revision dono ho aur checker 0 Errors de |
+| Notes complete hone par user ko poochna "README update karun?" | Step 4 automatic: README + Daily Tracker khud update, phir Completion Message |
+| Bina poochhe `git push` kar dena | Sirf commands suggest karo, push user ke kehne par |
 | Cell 8 ka `fruits` cell 10 mein bina banaye use karna | Har cell mein variable dobara banao |
 | Notes mein "Level 2 — ..." jaise label likhna | Seedhi, natural Hinglish |
 | Rulebook / `AGENTS.md` ko "sudhaar" dena | Locked — sirf `RULEBOOK UNLOCK` par |
+| Pehle topic par rules follow, 5wen topic par dheel ("pichhli baar jaisa") | **Har** topic par rulebook + template pattern dobara dekho, checker chalao |
+| Script milte hi "template se banayenge" jaisa msg ya file banane ki permission maangna | Chupchap file banao (Title+Intro+Outline), seedha topic list do |
+| Outline mein `- 1. Topic` jaisa manual number | Bina number ke bullets |
 
 ---
 
-## 11. User ke liye Quick Start (Har Nayi Notebook par yeh Prompt Paste Karein)
+## 11. User ke liye Quick Start (Nayi Notebook par yeh Prompt Paste Karein)
 
 ```
-Nayi file: <folder>/NNN_Title.ipynb   |   Script: Scripts/NNN.txt
-Pehle NOTES_RULEBOOK.md poori padho. Phir script padhkar topic list batao
-aur ruk jao. Jab tak main topic na bolun, notebook mein kuch mat likhna.
+new script: <script.txt> | folder: <01_Basic_Python>  — isme add karna
 ```
-Topic bolne ke liye: `"Ab Point: slicing add karo"` | Last mein: `"Ab Common Errors aur Quick Revision add karo"` | `"Practice Time bhi add karo"`.
+(File ka naam, Title, Intro, Outline sab AI khud banayega — poochega nahi.) Phir topic bolo: `"Ab Point: slicing add karo"` | Last mein: `"Ab Common Errors aur Quick Revision add karo"` | `"Practice Time bhi add karo"`.
+**Check:** har reply ki pehli line `📖 Rulebook v2.3 padh liya ...` honi chahiye. Na dikhe to samjho AI rulebook bhool gaya — bolo: *"Rulebook dobara padho."*
 
 ---
 
 ## 12. Changelog
 
+- **v2.3 (20 Dec 2026):** Step 4 automatic: `Common Errors & Solutions` + `Quick Revision Summary` dono ban-te hi README `✅ Done` + Daily Tracker khud update (bina poochhe), phir Completion Message (Git push suggestion; push user ke kehne par).
+- **v2.2 (20 Dec 2026):** Nayi script par file khud ban jati hai (Title+Intro+Outline, bina pooche, script `Scripts/NNN.txt` mein move); process wale msg band; rulebook padhna + checker + self-check **har reply** par; checker mein `--wip` mode; Outline bullets bina manual number, aur Outline sync rule.
 - **v2.1 (20 Dec 2026):** Rulebook, template, checker ek locked folder `ZZ_DO_NOT_TOUCH/` mein gaye (root par sirf `AGENTS.md` + notes folders); `.agents/` hataya; Lock rule (`RULEBOOK UNLOCK`); self-contained cells, "Level" label mana, kahani + Bonus code zaroori; checker mein naye checks.
 - **v2.0 (19 Dec 2026):** Rulebook ko priorities ke saath dobara likha; section 0 (AI ke liye), Reply format, Self-Check, Script cleaning, README tracker formulas, Practice Time (optional), Quick Revision table 3 columns standard, `AGENTS.md` + `ZZ_DO_NOT_TOUCH/Tools/check_notebook.py` + `Template/` add hue.
 - **v1.0:** Pehla version (workflow, language, notebook structure, errors, summary, git rules).

@@ -6,6 +6,7 @@ Sirf Python standard library use hoti hai (kuch install nahi karna).
 
 Use karne ka tarika (repo ki root folder se):
     python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py "01_Python Basic/008_Lists.ipynb"
+    python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py --wip "01_Basic_Python/004_Data_Types.ipynb"   # kaam ke dauran (adhuri notebook)
     python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py --all          # saari notebooks
     python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py --readme       # README ka tracker/links bhi check
     python ZZ_DO_NOT_TOUCH/Tools/check_notebook.py --all --readme
@@ -71,9 +72,9 @@ class Report:
         print(f"   → {len(self.errors)} Errors, {len(self.warnings)} Warnings")
 
 
-def check_notebook(path: Path) -> Report:
+def check_notebook(path: Path, wip: bool = False) -> Report:
     rel = path.relative_to(ROOT) if path.is_absolute() and ROOT in path.parents else path
-    r = Report(str(rel))
+    r = Report(str(rel) + ("  [WIP mode]" if wip else ""))
     in_template = "Template" in path.parts and "ZZ_DO_NOT_TOUCH" in path.parts
 
     # 1. Filename convention
@@ -107,6 +108,13 @@ def check_notebook(path: Path) -> Report:
             body = [l for l in before_outline.splitlines()[1:] if l.strip()]
             if not body:
                 r.err("Title aur Outline ke beech 2-3 line ki Intro nahi hai (pehle Intro, phir Outline).", 0)
+            ol = first.split("**Outline:**")[1]
+            numbered = [l.strip() for l in ol.splitlines() if re.match(r"^\s*[-*]\s+\d+[.)]\s", l)]
+            if numbered:
+                r.err(f"Outline bullets mein haath se numbers likhe hain (`{numbered[0]}`) - bullets bina number ke likho.", 0)
+            ob = [re.sub(r"^[-*]\s+", "", l.strip()) for l in ol.splitlines() if re.match(r"^\s*[-*]\s+", l)]
+            if [norm_title(b) for b in ob[-2:]] != ["common errors & solutions", "quick revision summary"]:
+                r.err("Outline ke last 2 bullets `Common Errors & Solutions` aur `Quick Revision Summary` hone chahiye.", 0)
         if re.search(r"^##\s", first, re.M):
             r.warn("Pehle cell mein topic ka content (`##`) hai - pehle cell mein sirf Title + Intro + Outline hona chahiye.", 0)
 
@@ -124,15 +132,18 @@ def check_notebook(path: Path) -> Report:
                 elif not re.match(r"^---\s*\n+\s*##\s", s.lstrip()):
                     r.warn("`---` divider ke turant baad `## N.` heading honi chahiye.", i)
     if not sections:
-        r.err("Koi `## N. Topic` section nahi mila.")
+        if wip:
+            r.warn("Abhi koi `## N. Topic` section nahi hai (sirf Title+Intro+Outline) - draft ke liye theek hai.")
+        else:
+            r.err("Koi `## N. Topic` section nahi mila.")
     else:
         nums = [n for _, n, _ in sections]
         if nums != list(range(1, len(nums) + 1)):
             r.err(f"Section numbering 1,2,3... bina gap ke nahi hai: {nums}")
         titles = [norm_title(t) for _, _, t in sections]
-        if titles[-1] != "quick revision summary":
+        if not wip and titles[-1] != "quick revision summary":
             r.err(f"Aakhri section `Quick Revision Summary` hona chahiye (abhi: `{sections[-1][2]}`).", sections[-1][0])
-        if len(titles) < 2 or titles[-2] != "common errors & solutions":
+        if not wip and (len(titles) < 2 or titles[-2] != "common errors & solutions"):
             idx = [k for k, t in enumerate(titles) if t == "common errors & solutions"]
             hint = [t for _, _, t in sections if "error" in t.lower()]
             if idx:
@@ -145,20 +156,17 @@ def check_notebook(path: Path) -> Report:
                 r.err("`Common Errors & Solutions` section mila hi nahi (Quick Revision se theek pehle hona chahiye).")
 
         # Outline vs actual sections
-        if "**Outline:**" in first:
+        if "**Outline:**" in first and not wip:
             outline = first.split("**Outline:**")[1]
             bullets = [re.sub(r"^[-*]\s+", "", l.strip()) for l in outline.splitlines() if re.match(r"^\s*[-*]\s+", l)]
             if len(bullets) != len(sections):
                 r.warn(f"Outline mein {len(bullets)} bullets hain par {len(sections)} sections hain - Outline = ek bullet per section.", 0)
-            tail = [norm_title(b) for b in bullets[-2:]]
-            if tail != ["common errors & solutions", "quick revision summary"]:
-                r.err("Outline ke last 2 bullets `Common Errors & Solutions` aur `Quick Revision Summary` hone chahiye.", 0)
 
     # 4. Last cell: summary table + trailing ---
     last = src(cells[-1]).strip()
-    if not last.endswith("---"):
+    if not wip and not last.endswith("---"):
         r.err("Aakhri cell `---` par khatam hona chahiye.", len(cells) - 1)
-    if "Quick Revision" in last:
+    if not wip and "Quick Revision" in last:
         rows = [l for l in last.splitlines() if l.strip().startswith("|")]
         if len(rows) < 3:
             r.err("Quick Revision Summary mein table (header + rows) nahi hai.", len(cells) - 1)
@@ -224,7 +232,7 @@ def check_notebook(path: Path) -> Report:
 
     # 6. Common Errors section ke andar ❌ aur ✅ hone chahiye
     ce = [s_ for s_ in sections if norm_title(s_[2]) == "common errors & solutions"]
-    if ce:
+    if ce and not wip:
         start = ce[0][0]
         end = next((s_[0] for s_ in sections if s_[0] > start), len(cells))
         block = cells[start:end]
@@ -345,6 +353,8 @@ def main():
     ap = argparse.ArgumentParser(description="NOTES_RULEBOOK.md ke rules check karo.")
     ap.add_argument("files", nargs="*", help="Notebook path(s)")
     ap.add_argument("--all", action="store_true", help="Saari course notebooks check karo")
+    ap.add_argument("--wip", action="store_true",
+                    help="Kaam chal raha hai (topics add ho rahe hain): 'last 2 sections', Outline-count, last-cell checks skip. Notebook complete hone par bina --wip ke chalao.")
     ap.add_argument("--readme", action="store_true", help="README ka tracker/links bhi check karo")
     a = ap.parse_args()
 
@@ -361,7 +371,7 @@ def main():
         if not t.exists():
             print(f"❌ File nahi mili: {t}")
             return 2
-        reports.append(check_notebook(t.resolve()))
+        reports.append(check_notebook(t.resolve(), wip=a.wip))
     if a.readme:
         reports.append(check_readme())
 
