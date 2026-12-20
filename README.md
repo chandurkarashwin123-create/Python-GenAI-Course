@@ -116,6 +116,7 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | 002 | [002_Syntax_and_Semantics.ipynb](./01_Basic_Python/002_Syntax_and_Semantics.ipynb) | Syntax & Semantics, Comments, Case Sensitivity, Indentation, Line Continuation, Dynamic Typing | 20 Dec 2026 | ✅ Done |
 | 003 | [003_Variables.ipynb](./01_Basic_Python/003_Variables.ipynb) | Variables, Naming Conventions, Basic Types (`int`, `float`, `str`, `bool`), Type Conversion, Dynamic Typing, `input()` Calculator | 20 Dec 2026 | ✅ Done |
 | 004 | [004_Data_Types.ipynb](./01_Basic_Python/004_Data_Types.ipynb) | Data Types Intro, `int`, `float`, `str` & Methods, `bool`, String + Int Typecasting Fix | 20 Dec 2026 | ✅ Done |
+| 005 | [005_Operators.ipynb](./01_Basic_Python/005_Operators.ipynb) | Arithmetic (`+`, `-`, `*`, `/`, `//`, `%`, `**`), Comparison (`==`, `!=`, `>`, `<`, `>=`, `<=`), Logical (`and`, `or`, `not`), Simple Calculator | 20 Dec 2026 | ✅ Done |
 
 ---
 
@@ -148,4 +149,4 @@ pip install ipykernel
 
 | Date | Status | Topics Covered |
 | :--- | :---: | :--- |
-| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`: `int`, `float`, `str`, `bool`, Typecasting Fix) |
+| `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`), Operators (`005`: Arithmetic, Comparison, Logical, Calculator) |
