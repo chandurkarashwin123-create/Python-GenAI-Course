@@ -131,6 +131,7 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | :--- | :--- | :--- | :--- | :--- |
 | 008 | [008_Lists.ipynb](./03_Data_Structures_Using_Python/008_Lists.ipynb) | Creating Lists, Indexing & Slicing, Modify, List Methods, `enumerate()`, List Comprehension | 20 Dec 2026 | ✅ Done |
 | 009 | [009_Tuples.ipynb](./03_Data_Structures_Using_Python/009_Tuples.ipynb) | Creating Tuples, Indexing & Slicing, `+`/`*` Operations, Immutability, `count()`/`index()`, Packing/Unpacking, Nested Tuples | 22 Dec 2026 | ✅ Done |
+| 010 | [010_Dictionaries.ipynb](./03_Data_Structures_Using_Python/010_Dictionaries.ipynb) | Creating Dicts, `[]`/`.get()`, Modify & `del`, Methods & Shallow `copy()`, Iteration, Nested Dicts, Comprehension, Frequency & Merge | 22 Dec 2026 | ✅ Done |
 
 ---
 
@@ -165,4 +166,4 @@ pip install ipykernel
 | :--- | :---: | :--- |
 | `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`), Operators (`005`), Conditional Statements (`006`), Loops (`007`), Lists (`008`: Indexing, Slicing, Methods, `enumerate()`, Comprehension) |
 | `21-Dec-26` (Mon) | 🟢 Done | Lists (`008`: Slicing Train analogy aur `index()`/`count()` improvements) |
-| `22-Dec-26` (Tue) | 🟢 Done | Tuples (`009`: Indexing, Slicing, Operations, Immutability, Methods, Packing/Unpacking, Nested Tuples) |
+| `22-Dec-26` (Tue) | 🟢 Done | Tuples (`009`), Dictionaries (`010`: `[]`/`.get()`, Modify, Methods & Shallow `copy()`, Nested, Comprehension, Frequency & Merge) |

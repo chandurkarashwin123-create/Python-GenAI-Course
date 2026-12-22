@@ -2,7 +2,7 @@
 
 > 🔒 **Yeh file `ZZ_DO_NOT_TOUCH/` folder mein hai. AI isse (ya is folder ki kisi bhi file ya `AGENTS.md` ko) kabhi edit nahi karega — sirf tab, jab user ke message mein exact phrase `RULEBOOK UNLOCK` likha ho.**
 
-> **Last updated:** 20 Dec 2026 (v2.3) | **Repo:** `GenAiCourse` | **Student:** Ashwin (Python bilkul zero se seekh raha hai, English kamzor hai)
+> **Last updated:** 22 Dec 2026 (v2.3) | **Repo:** `GenAiCourse` | **Student:** Ashwin (Python bilkul zero se seekh raha hai, English kamzor hai)
 
 Yeh rulebook batati hai ki is repo mein **har notebook (`.ipynb`) aur har note kaise banega**. Isme **MUST** = zaroor karna, **NEVER** = bilkul nahi karna.
 
@@ -15,7 +15,7 @@ Yeh rulebook batati hai ki is repo mein **har notebook (`.ipynb`) aur har note k
 > ⚠️ **Yeh har reply par lagu hai, sirf pehle message par nahi.** Har naye message par (naya topic, chhota sudhaar, README — kuch bhi) pehle section 0, 2, 3, 8, 9 **dobara padho**, chaahe baat-cheet kitni bhi lambi ho gayi ho. Pichhli reply ki yaad par bharosa **NEVER**. Pehle topic par jo quality thi, 10wen topic par bhi wahi chahiye.
 
 1. **Reply ki pehli line (proof) — HAR reply mein:** `📖 Rulebook v2.3 padh liya | Kaam: <1 line mein> | Target file: <path>`
-2. **Sirf Target File:** Jis file par kaam bola gaya, sirf wahi file badlegi. Doosri notebook ko **NEVER** touch karna. (Exceptions: `README.md` section 7 ke hisaab se, aur nayi script ko `Scripts/NNN.txt` mein move karna.)
+2. **Sirf Target File:** Jis file par kaam bola gaya, sirf wahi file badlegi. Doosri notebook ko **NEVER** touch karna. (Exception: `README.md` section 7 ke hisaab se.)
 3. **Jitna Bola Utna Hi:** User jo topic bole sirf wahi likho. Aage ke topics, Common Errors, Summary — **jab tak user na bole, mat likho.**
 4. **Template se Shuru (chupchap):** Nayi notebook `ZZ_DO_NOT_TOUCH/Template/Notebook_Template.ipynb` ki copy se banao. Yeh **andar ki process** hai — user ko bataana **NEVER** ("template se banayenge", "checker chalaya" jaise process wale msg nahi). Reply mein sirf kaam ka result dikhao.
 5. **Script ko Saaf Karke Padho:** Hindi subtitle script machine-translate hoti hai — usme galat words, "uh/um", aur toote hue sentences hote hain. Seedha copy-paste **NEVER** (section 2.7).
@@ -35,7 +35,7 @@ Yeh rulebook batati hai ki is repo mein **har notebook (`.ipynb`) aur har note k
 1. Script **poori** padho aur saaf karo (section 2.7).
 2. **File ka naam khud tay karo:** saare course folders ki sabse badi `NNN` + 1, aur video ke title se `Title_Case` (jaise `004_Data_Types.ipynb`). User ke diye folder mein banao (folder na ho to `NN_Title_Case` naam se banao).
 3. **Notebook banao** (template ki copy se) aur usme **sirf first cell** rakho: `# Title` + 2–3 line Intro + `**Outline:**` (script ke topics, bina number ke bullets, last mein `Common Errors & Solutions` aur `Quick Revision Summary`). Template ke baaki placeholder cells **hata do** — notebook mein `<...>` wala koi text nahi bachna chahiye.
-4. **Script ko move karo:** agar script repo ke root par (ya kahin aur) padi hai to `<folder>/Scripts/NNN.txt` mein **move** karo (root saaf rahe). Reply mein 1 line bata do.
+4. **Script ko root par hi rehne do:** `script.txt` repo ke root par hi rahegi (use `.gitignore` mein rakha gaya hai taaki Git par push na ho). Move, rename ya delete **NEVER**.
 5. Checker chalao: `--wip` → 0 Errors.
 
 **Reply mein sirf yeh (process ke baare mein kuch nahi):**
@@ -44,7 +44,7 @@ Yeh rulebook batati hai ki is repo mein **har notebook (`.ipynb`) aur har note k
 
 🎬 Video kis baare mein hai: <2–3 line Hinglish>
 📋 Topic list: <numbered, har topic ke saamne 1 line>
-📄 File ban gayi: <path> (Title + Intro + Outline add) | Script: <Scripts/NNN.txt>
+📄 File ban gayi: <path> (Title + Intro + Outline add)
 ⚠️ Script ki galtiyan (confirm karein): <sirf agar koi ho>
 
 Pehla topic kaunsa likhun?
@@ -96,7 +96,7 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 - Kahani ke baad **alag bullet mein "Python se Connection"**: kahani ka kaunsa hissa Python ka kaunsa hissa hai.
 - **Math / Logic / Comparison / Formula** (`//`, `%`, `==`, `and`, ya aage Deep Learning ki math): dry numbers (`a = 45, b = 55`) ki jagah **chhote bachche wali rozmarra kahani** (21 chocolates 5 doston mein, roller coaster ki age limit, school pass marks).
 - Kahani **pura concept cover kare** — agar kahani sirf aadhe concept par fit baithti hai to doosri kahani lo, kahani ko tod-marod kar mat kheencho.
-- **Example mein naam:** `name`, `age`, `fruits`, `num1`, `Ashwin` jaise simple naam. `x1`, `tmp`, `data2` jaise bekar naam nahi.
+- **Example mein naam:** Variables ke liye `name`, `age`, `fruits`, `num1` jaise simple naam (`x1`, `tmp`, `data2` jaise bekar naam nahi), aur **user/insaan ke naam hamesha Hindu bhagwano ke naam** hi rakho (jaise `Ram`, `Krishna`, `Shiva`, `Ganesh`, `Hanuman`, `Lakshmi`, `Saraswati`).
 
 ### 2.5 4-Step Pattern (Gold Standard)
 **Kab lagana hai:** jab koi **naya syntax / function / method / keyword** aaye jo code likhne ka tarika badal deta hai (jaise `enumerate()`, slicing, list comprehension, `f-string`, `try/except`).
@@ -126,7 +126,7 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
   - Timestamps, "uh", "umm", doharav, "ठीक है?" — sab hata do.
   - Teacher ki baat ko **sikhne ke sahi order** mein lagao; video ka order zaroori nahi.
   - Agar teacher ke code mein galti ya bekar naam hain to **notes mein theek karke** likho (aur reply mein batao).
-- Script ko **`Scripts/NNN.txt`** (jaise `Scripts/008.txt`) mein rakha jata hai — **NEVER edit** karna.
+- Script repo ke root par **`script.txt`** mein rehti hai (`.gitignore` mein) — ise move, delete ya edit **NEVER** karna.
 
 ---
 
@@ -173,7 +173,7 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 2. Uske neeche **alag code cell, `# ❌` se shuru, aur uncommented (LIVE)** — run karne par asli red error dikhe. Poora code `#` se comment **NEVER**.
 3. Error ke 1 line mein samjhao: **error ka naam padhna kaise hai** (Traceback ki aakhri line hi asli baat hai).
 4. Sabke baad ek `### ✅ In Errors ko Sahi Kaise Karein? (Solutions)` markdown + **working code cell** jo wahi code bina error ke chalaye.
-5. ⚠️ **Run All Tip:** Live error cell par Jupyter **ruk jata hai**, isliye ❌ cells hamesha Errors section mein hi rakho (sabse neeche), aur ✅ Solution cell ko alag se Run karo.
+5. ⚠️ **Inline Live Error Rule:** Kisi concept ko samjhane ke liye agar **usi point par** live error (`# ❌`) dikhana zaroori ho (jaise `.get()` se pehle `KeyError`), to **us point ke andar ek chhota live error demo cell** rakh sakte hain — aur uske neeche turant working solution cell dena hai. (`Common Errors & Solutions` section phir bhi aakhir mein rahega. Run All par Jupyter error cell par ruk jata hai, isliye aage ke cells alag se Run karein.)
 
 ### 3.5 Practice Time *(Optional — AI poochhe, user "haan" bole tabhi add karna)*
 - Heading: `## N. Practice Time (Khud Karke Dekho) 🧪`
@@ -211,7 +211,7 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 
 - **Notebook:** `NNN_Title_Case.ipynb` — number sabse zaroori, hamesha sequence mein (`008_Lists.ipynb`, `009_Tuples.ipynb`). Spelling theek, underscore + TitleCase. Vague naam (`Note`, `basic`) ya galat spelling ho to number rakh kar title rename karo.
 - **Naye Folders:** `NN_Title_Case` **underscore ke saath** (jaise `03_Functions_and_Files`, `02_Data_Structure`) — space nahi. Purana `01_Python Basic` rename karna ho to README ke links bhi saath mein badlo (`%20` → `_`).
-- **Script:** `<Folder>/Scripts/NNN.txt` (notebook number wahi jo notebook ka). **Diagram:** `<Folder>/Diagrams/Naam.png`.
+- **Script:** root par `script.txt` (`.gitignore` mein — Git par push nahi hoti). **Diagram:** `<Folder>/Diagrams/Naam.png`.
 - **Repo ka Layout:** root par sirf `AGENTS.md`, `README.md`, `.gitignore`, course folders (`01_...`, `02_...`) aur ek locked folder `ZZ_DO_NOT_TOUCH/` (iske andar `NOTES_RULEBOOK.md`, `Template/`, `Tools/`). `ZZ_DO_NOT_TOUCH` course folder nahi hai — progress mein mat ginna, aur isme notes **NEVER** banana.
 - **Git Hygiene:** `venv/`, `__pycache__/`, `.ipynb_checkpoints/`, `.env` hamesha `.gitignore` mein.
 
@@ -339,6 +339,7 @@ new script: <script.txt> | folder: <01_Basic_Python>  — isme add karna
 
 ## 12. Changelog
 
+- **v2.3 (22 Dec 2026):** `script.txt` root level par hi rehti hai (`.gitignore` mein, move/delete mana); concept samjhane ke liye inline live error cell (`# ❌`) usi point par rakhna allowed hai (Rule 3.4.5); examples mein user/insaan ke naam Hindu bhagwano ke naam hi honge (Section 2.4).
 - **v2.3 (20 Dec 2026):** Step 4 automatic: `Common Errors & Solutions` + `Quick Revision Summary` dono ban-te hi README `✅ Done` + Daily Tracker khud update (bina poochhe), phir Completion Message (Git push suggestion; push user ke kehne par).
 - **v2.2 (20 Dec 2026):** Nayi script par file khud ban jati hai (Title+Intro+Outline, bina pooche, script `Scripts/NNN.txt` mein move); process wale msg band; rulebook padhna + checker + self-check **har reply** par; checker mein `--wip` mode; Outline bullets bina manual number, aur Outline sync rule.
 - **v2.1 (20 Dec 2026):** Rulebook, template, checker ek locked folder `ZZ_DO_NOT_TOUCH/` mein gaye (root par sirf `AGENTS.md` + notes folders); `.agents/` hataya; Lock rule (`RULEBOOK UNLOCK`); self-contained cells, "Level" label mana, kahani + Bonus code zaroori; checker mein naye checks.
