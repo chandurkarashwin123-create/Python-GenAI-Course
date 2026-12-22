@@ -130,6 +130,7 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | # | Notebook File | Topics Covered | Date (Milestone) | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | 008 | [008_Lists.ipynb](./03_Data_Structures_Using_Python/008_Lists.ipynb) | Creating Lists, Indexing & Slicing, Modify, List Methods, `enumerate()`, List Comprehension | 20 Dec 2026 | ✅ Done |
+| 009 | [009_Tuples.ipynb](./03_Data_Structures_Using_Python/009_Tuples.ipynb) | Creating Tuples, Indexing & Slicing, `+`/`*` Operations, Immutability, `count()`/`index()`, Packing/Unpacking, Nested Tuples | 22 Dec 2026 | ✅ Done |
 
 ---
 
@@ -148,18 +149,20 @@ pip install ipykernel
 
 ## Daily Study Tracker
 
-**Total Study Days:** `1` &nbsp;|&nbsp; **Missed Days:** `0` &nbsp;|&nbsp; **Current Streak:** `1 Day`
+**Total Study Days:** `3` &nbsp;|&nbsp; **Missed Days:** `0` &nbsp;|&nbsp; **Current Streak:** `3 Days`
 
 `🟢 Done` &nbsp; `🔵 Active` &nbsp; `🔴 Missed` &nbsp; `⚪ Upcoming`
 
-### Weekly View — Dec 2026 (Week 3)
+### Weekly View — Dec 2026 (Week 4)
 
-| Mon 14 | Tue 15 | Wed 16 | Thu 17 | Fri 18 | Sat 19 | Sun 20 |
+| Mon 21 | Tue 22 | Wed 23 | Thu 24 | Fri 25 | Sat 26 | Sun 27 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| ⚪ — | ⚪ — | ⚪ — | ⚪ — | ⚪ — | ⚪ — | 🟢 Done |
+| 🟢 Done | 🟢 Done | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming |
 
 ### Daily Log
 
 | Date | Status | Topics Covered |
 | :--- | :---: | :--- |
 | `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`), Operators (`005`), Conditional Statements (`006`), Loops (`007`), Lists (`008`: Indexing, Slicing, Methods, `enumerate()`, Comprehension) |
+| `21-Dec-26` (Mon) | 🟢 Done | Lists (`008`: Slicing Train analogy aur `index()`/`count()` improvements) |
+| `22-Dec-26` (Tue) | 🟢 Done | Tuples (`009`: Indexing, Slicing, Operations, Immutability, Methods, Packing/Unpacking, Nested Tuples) |
