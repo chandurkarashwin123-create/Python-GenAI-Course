@@ -2,7 +2,7 @@
 
 > 🔒 **Yeh file `ZZ_DO_NOT_TOUCH/` folder mein hai. AI isse (ya is folder ki kisi bhi file ya `AGENTS.md` ko) kabhi edit nahi karega — sirf tab, jab user ke message mein exact phrase `RULEBOOK UNLOCK` likha ho.**
 
-> **Last updated:** 22 Dec 2026 (v2.3) | **Repo:** `GenAiCourse` | **Student:** Ashwin (Python bilkul zero se seekh raha hai, English kamzor hai)
+> **Last updated:** 23 Dec 2026 (v2.3) | **Repo:** `GenAiCourse` | **Student:** Ashwin (Python bilkul zero se seekh raha hai, English kamzor hai)
 
 Yeh rulebook batati hai ki is repo mein **har notebook (`.ipynb`) aur har note kaise banega**. Isme **MUST** = zaroor karna, **NEVER** = bilkul nahi karna.
 
@@ -97,6 +97,7 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 - **Math / Logic / Comparison / Formula** (`//`, `%`, `==`, `and`, ya aage Deep Learning ki math): dry numbers (`a = 45, b = 55`) ki jagah **chhote bachche wali rozmarra kahani** (21 chocolates 5 doston mein, roller coaster ki age limit, school pass marks).
 - Kahani **pura concept cover kare** — agar kahani sirf aadhe concept par fit baithti hai to doosri kahani lo, kahani ko tod-marod kar mat kheencho.
 - **Example mein naam:** Variables ke liye `name`, `age`, `fruits`, `num1` jaise simple naam (`x1`, `tmp`, `data2` jaise bekar naam nahi), aur **user/insaan ke naam hamesha Hindu bhagwano ke naam** hi rakho (jaise `Ram`, `Krishna`, `Shiva`, `Ganesh`, `Hanuman`, `Lakshmi`, `Saraswati`).
+- **Paison ke examples:** Paison, price, ya currency ke liye hamesha **Indian Rupees (`₹`)** aur Indian pricing flow use karein (`$` / dollars nahi).
 
 ### 2.5 4-Step Pattern (Gold Standard)
 **Kab lagana hai:** jab koi **naya syntax / function / method / keyword** aaye jo code likhne ka tarika badal deta hai (jaise `enumerate()`, slicing, list comprehension, `f-string`, `try/except`).
@@ -339,6 +340,7 @@ new script: <script.txt> | folder: <01_Basic_Python>  — isme add karna
 
 ## 12. Changelog
 
+- **v2.3 (23 Dec 2026):** Paison/currency ke examples mein hamesha Indian Rupees (`₹`) aur Indian pricing flow use karna (`$` nahi) — Section 2.4.
 - **v2.3 (22 Dec 2026):** `script.txt` root level par hi rehti hai (`.gitignore` mein, move/delete mana); concept samjhane ke liye inline live error cell (`# ❌`) usi point par rakhna allowed hai (Rule 3.4.5); examples mein user/insaan ke naam Hindu bhagwano ke naam hi honge (Section 2.4).
 - **v2.3 (20 Dec 2026):** Step 4 automatic: `Common Errors & Solutions` + `Quick Revision Summary` dono ban-te hi README `✅ Done` + Daily Tracker khud update (bina poochhe), phir Completion Message (Git push suggestion; push user ke kehne par).
 - **v2.2 (20 Dec 2026):** Nayi script par file khud ban jati hai (Title+Intro+Outline, bina pooche, script `Scripts/NNN.txt` mein move); process wale msg band; rulebook padhna + checker + self-check **har reply** par; checker mein `--wip` mode; Outline bullets bina manual number, aur Outline sync rule.

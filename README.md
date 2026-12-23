@@ -139,6 +139,7 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | # | Notebook File | Topics Covered | Date (Milestone) | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | 012 | [012_Functions.ipynb](./04_Functions_In_Python/012_Functions.ipynb) | `def` & Docstring, Parameters, Default Parameters, `*args`, `**kwargs`, `return` (Single & Multiple) | 23 Dec 2026 | ✅ Done |
+| 013 | [013_Functions_Examples.ipynb](./04_Functions_In_Python/013_Functions_Examples.ipynb) | Temperature Converter, Password Checker (`input()`), Shopping Cart (`₹`), Palindrome (`[::-1]`), Recursion Factorial, Word Frequency & Email Validator (`re`) | 23 Dec 2026 | ✅ Done |
 
 ---
 
@@ -174,4 +175,4 @@ pip install ipykernel
 | `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`), Operators (`005`), Conditional Statements (`006`), Loops (`007`), Lists (`008`: Indexing, Slicing, Methods, `enumerate()`, Comprehension) |
 | `21-Dec-26` (Mon) | 🟢 Done | Lists (`008`: Slicing Train analogy aur `index()`/`count()` improvements) |
 | `22-Dec-26` (Tue) | 🟢 Done | Tuples (`009`), Dictionaries (`010`: `[]`/`.get()`, Modify, Methods & Shallow `copy()`, Nested, Comprehension, Frequency & Merge) |
-| `23-Dec-26` (Wed) | 🟢 Done | Lists Real-World Examples (`011`), Functions (`012`: `def`, Default Params, `*args`, `**kwargs`, `return`) |
+| `23-Dec-26` (Wed) | 🟢 Done | Lists Real-World Examples (`011`), Functions (`012`: `def`, Default Params, `*args`, `**kwargs`, `return`), Functions Real-World Examples (`013`: Temperature, Password, Cart `₹`, Palindrome, Recursion, Word Freq, Email) |
