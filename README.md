@@ -134,6 +134,12 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | 010 | [010_Dictionaries.ipynb](./03_Data_Structures_Using_Python/010_Dictionaries.ipynb) | Creating Dicts, `[]`/`.get()`, Modify & `del`, Methods & Shallow `copy()`, Iteration, Nested Dicts, Comprehension, Frequency & Merge | 22 Dec 2026 | ✅ Done |
 | 011 | [011_List_Real_World_Examples.ipynb](./03_Data_Structures_Using_Python/011_List_Real_World_Examples.ipynb) | To-Do List, Student Grades (`sum`/`max`/`min`), Inventory Manager, User Feedback Analyzer | 23 Dec 2026 | ✅ Done |
 
+**`04_Functions_In_Python/`:**
+
+| # | Notebook File | Topics Covered | Date (Milestone) | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 012 | [012_Functions.ipynb](./04_Functions_In_Python/012_Functions.ipynb) | `def` & Docstring, Parameters, Default Parameters, `*args`, `**kwargs`, `return` (Single & Multiple) | 23 Dec 2026 | ✅ Done |
+
 ---
 
 ## Local Environment Setup (Apne Laptop par Chalane ke liye)
@@ -168,4 +174,4 @@ pip install ipykernel
 | `20-Dec-26` (Sun) | 🟢 Done | Virtual Environment Setup (`001`), Syntax & Semantics (`002`), Variables & Typecasting (`003`), Data Types (`004`), Operators (`005`), Conditional Statements (`006`), Loops (`007`), Lists (`008`: Indexing, Slicing, Methods, `enumerate()`, Comprehension) |
 | `21-Dec-26` (Mon) | 🟢 Done | Lists (`008`: Slicing Train analogy aur `index()`/`count()` improvements) |
 | `22-Dec-26` (Tue) | 🟢 Done | Tuples (`009`), Dictionaries (`010`: `[]`/`.get()`, Modify, Methods & Shallow `copy()`, Nested, Comprehension, Frequency & Merge) |
-| `23-Dec-26` (Wed) | 🟢 Done | Lists Real-World Examples (`011`: To-Do List, Student Grades, Inventory, User Feedback) |
+| `23-Dec-26` (Wed) | 🟢 Done | Lists Real-World Examples (`011`), Functions (`012`: `def`, Default Params, `*args`, `**kwargs`, `return`) |
