@@ -140,6 +140,7 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | :--- | :--- | :--- | :--- | :--- |
 | 012 | [012_Functions.ipynb](./04_Functions_In_Python/012_Functions.ipynb) | `def` & Docstring, Parameters, Default Parameters, `*args`, `**kwargs`, `return` (Single & Multiple) | 23 Dec 2026 | ✅ Done |
 | 013 | [013_Functions_Examples.ipynb](./04_Functions_In_Python/013_Functions_Examples.ipynb) | Temperature Converter, Password Checker (`input()`), Shopping Cart (`₹`), Palindrome (`[::-1]`), Recursion Factorial, Word Frequency & Email Validator (`re`) | 23 Dec 2026 | ✅ Done |
+| 014 | [014_Lambda_Functions.ipynb](./04_Functions_In_Python/014_Lambda_Functions.ipynb) | Lambda Syntax (`def` vs `lambda`), Single & Multiple Parameters, `map()` + `lambda` & Lazy Loading | 25 Dec 2026 | ✅ Done |
 
 ---
 
@@ -158,7 +159,7 @@ pip install ipykernel
 
 ## Daily Study Tracker
 
-**Total Study Days:** `4` &nbsp;|&nbsp; **Missed Days:** `0` &nbsp;|&nbsp; **Current Streak:** `4 Days`
+**Total Study Days:** `5` &nbsp;|&nbsp; **Missed Days:** `1` &nbsp;|&nbsp; **Current Streak:** `1 Days`
 
 `🟢 Done` &nbsp; `🔵 Active` &nbsp; `🔴 Missed` &nbsp; `⚪ Upcoming`
 
@@ -166,7 +167,7 @@ pip install ipykernel
 
 | Mon 21 | Tue 22 | Wed 23 | Thu 24 | Fri 25 | Sat 26 | Sun 27 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟢 Done | 🟢 Done | 🟢 Done | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming |
+| 🟢 Done | 🟢 Done | 🟢 Done | 🔴 Missed | 🟢 Done | ⚪ Upcoming | ⚪ Upcoming |
 
 ### Daily Log
 
@@ -176,3 +177,5 @@ pip install ipykernel
 | `21-Dec-26` (Mon) | 🟢 Done | Lists (`008`: Slicing Train analogy aur `index()`/`count()` improvements) |
 | `22-Dec-26` (Tue) | 🟢 Done | Tuples (`009`), Dictionaries (`010`: `[]`/`.get()`, Modify, Methods & Shallow `copy()`, Nested, Comprehension, Frequency & Merge) |
 | `23-Dec-26` (Wed) | 🟢 Done | Lists Real-World Examples (`011`), Functions (`012`: `def`, Default Params, `*args`, `**kwargs`, `return`), Functions Real-World Examples (`013`: Temperature, Password, Cart `₹`, Palindrome, Recursion, Word Freq, Email) |
+| `24-Dec-26` (Thu) | 🔴 Missed | — |
+| `25-Dec-26` (Fri) | 🟢 Done | Lambda Functions (`014`: Syntax, Single/Multiple Params, `map()` & Lazy Loading) |
