@@ -142,6 +142,7 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | 013 | [013_Functions_Examples.ipynb](./04_Functions_In_Python/013_Functions_Examples.ipynb) | Temperature Converter, Password Checker (`input()`), Shopping Cart (`₹`), Palindrome (`[::-1]`), Recursion Factorial, Word Frequency & Email Validator (`re`) | 23 Dec 2026 | ✅ Done |
 | 014 | [014_Lambda_Functions.ipynb](./04_Functions_In_Python/014_Lambda_Functions.ipynb) | Lambda Syntax (`def` vs `lambda`), Single & Multiple Parameters, `map()` + `lambda` & Lazy Loading | 25 Dec 2026 | ✅ Done |
 | 015 | [015_Map_Function.ipynb](./04_Functions_In_Python/015_Map_Function.ipynb) | `map()` Basics & Lazy Loading, `map()` + `lambda`, Multiple Iterables, Built-ins (`int`, `str.upper`), List of Dicts | 25–26 Dec 2026 | ✅ Done |
+| 016 | [016_Filter_Function.ipynb](./04_Functions_In_Python/016_Filter_Function.ipynb) | `filter()` Basics & Lazy Loading, `filter()` + `lambda`, Multiple Conditions (`and`), List of Dicts | 26 Dec 2026 | ✅ Done |
 
 ---
 
@@ -180,4 +181,4 @@ pip install ipykernel
 | `23-Dec-26` (Wed) | 🟢 Done | Lists Real-World Examples (`011`), Functions (`012`: `def`, Default Params, `*args`, `**kwargs`, `return`), Functions Real-World Examples (`013`: Temperature, Password, Cart `₹`, Palindrome, Recursion, Word Freq, Email) |
 | `24-Dec-26` (Thu) | 🔴 Missed | — |
 | `25-Dec-26` (Fri) | 🟢 Done | Lambda Functions (`014`: Syntax, Single/Multiple Params, `map()` & Lazy Loading) |
-| `26-Dec-26` (Sat) | 🟢 Done | `map()` Function (`015`: Basics, `lambda`, Multiple Iterables, Built-ins `int`/`str.upper`, List of Dicts) |
+| `26-Dec-26` (Sat) | 🟢 Done | `map()` Function (`015`: Basics, `lambda`, Multiple Iterables, Built-ins `int`/`str.upper`, List of Dicts), `filter()` Function (`016`: Basics, `lambda`, Multiple Conditions `and`, List of Dicts) |
