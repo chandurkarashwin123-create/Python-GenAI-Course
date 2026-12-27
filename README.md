@@ -143,7 +143,21 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | 014 | [014_Lambda_Functions.ipynb](./04_Functions_In_Python/014_Lambda_Functions.ipynb) | Lambda Syntax (`def` vs `lambda`), Single & Multiple Parameters, `map()` + `lambda` & Lazy Loading | 25 Dec 2026 | ✅ Done |
 | 015 | [015_Map_Function.ipynb](./04_Functions_In_Python/015_Map_Function.ipynb) | `map()` Basics & Lazy Loading, `map()` + `lambda`, Multiple Iterables, Built-ins (`int`, `str.upper`), List of Dicts | 25–26 Dec 2026 | ✅ Done |
 | 016 | [016_Filter_Function.ipynb](./04_Functions_In_Python/016_Filter_Function.ipynb) | `filter()` Basics & Lazy Loading, `filter()` + `lambda`, Multiple Conditions (`and`), List of Dicts | 26 Dec 2026 | ✅ Done |
-| 017 | [017_Python_Revision_Test_Paper.ipynb](./04_Functions_In_Python/017_Python_Revision_Test_Paper.ipynb) | Complete Revision Test Paper (Modules 01–04: 45 Questions across 9 Topics + Code Cells) | 26 Dec 2026 | ✅ Done |
+
+**`05_Importing, Creating Modules And Packages/`:**
+
+| # | Notebook File | Topics Covered | Date (Milestone) | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 017 | [017_Importing_Modules_and_Packages.ipynb](./05_Importing,%20Creating%20Modules%20And%20Packages/017_Importing_Modules_and_Packages.ipynb) | `import math`, `dir()`/`help()`, Alias (`as`), `pip`/`numpy`, Custom Package (`__init__.py`), Sub-Packages & `test.py` | 26–27 Dec 2026 | ✅ Done |
+
+**`00_Test_Papers/`:**
+
+| # | Notebook File | Topics Covered | Date (Milestone) | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 001 | [001_Basic_Python_Test_Paper.ipynb](./00_Test_Papers/001_Basic_Python_Test_Paper.ipynb) | Basic Python Test (`001`–`005`: 25 Questions across 5 Topics) | 26 Dec 2026 | ✅ Done |
+| 002 | [002_Control_Flow_Test_Paper.ipynb](./00_Test_Papers/002_Control_Flow_Test_Paper.ipynb) | Control Flow Test (`006`–`007`: 30 Questions across 6 Topics) | 26 Dec 2026 | ✅ Done |
+| 003 | [003_Data_Structures_Test_Paper.ipynb](./00_Test_Papers/003_Data_Structures_Test_Paper.ipynb) | Data Structures Test (`008`–`011`: 30 Questions across 6 Topics) | 26 Dec 2026 | ✅ Done |
+| 004 | [004_Functions_Test_Paper.ipynb](./00_Test_Papers/004_Functions_Test_Paper.ipynb) | Functions Test (`012`–`016`: 25 Questions across 5 Topics) | 26 Dec 2026 | ✅ Done |
 
 ---
 
@@ -162,7 +176,7 @@ pip install ipykernel
 
 ## Daily Study Tracker
 
-**Total Study Days:** `6` &nbsp;|&nbsp; **Missed Days:** `1` &nbsp;|&nbsp; **Current Streak:** `2 Days`
+**Total Study Days:** `7` &nbsp;|&nbsp; **Missed Days:** `1` &nbsp;|&nbsp; **Current Streak:** `3 Days`
 
 `🟢 Done` &nbsp; `🔵 Active` &nbsp; `🔴 Missed` &nbsp; `⚪ Upcoming`
 
@@ -170,7 +184,7 @@ pip install ipykernel
 
 | Mon 21 | Tue 22 | Wed 23 | Thu 24 | Fri 25 | Sat 26 | Sun 27 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟢 Done | 🟢 Done | 🟢 Done | 🔴 Missed | 🟢 Done | 🟢 Done | ⚪ Upcoming |
+| 🟢 Done | 🟢 Done | 🟢 Done | 🔴 Missed | 🟢 Done | 🟢 Done | 🟢 Done |
 
 ### Daily Log
 
@@ -182,4 +196,5 @@ pip install ipykernel
 | `23-Dec-26` (Wed) | 🟢 Done | Lists Real-World Examples (`011`), Functions (`012`: `def`, Default Params, `*args`, `**kwargs`, `return`), Functions Real-World Examples (`013`: Temperature, Password, Cart `₹`, Palindrome, Recursion, Word Freq, Email) |
 | `24-Dec-26` (Thu) | 🔴 Missed | — |
 | `25-Dec-26` (Fri) | 🟢 Done | Lambda Functions (`014`: Syntax, Single/Multiple Params, `map()` & Lazy Loading) |
-| `26-Dec-26` (Sat) | 🟢 Done | `map()` Function (`015`: Basics, `lambda`, Multiple Iterables, Built-ins `int`/`str.upper`, List of Dicts), `filter()` Function (`016`: Basics, `lambda`, Multiple Conditions `and`, List of Dicts), Python Revision Test Paper (`017`: 45 Questions across Modules 01–04) |
+| `26-Dec-26` (Sat) | 🟢 Done | `map()` Function (`015`: Basics, `lambda`, Multiple Iterables, Built-ins `int`/`str.upper`, List of Dicts), `filter()` Function (`016`: Basics, `lambda`, Multiple Conditions `and`, List of Dicts), Practice Test Papers (`00_Test_Papers`: `001`–`004` for Modules `01`–`04`) |
+| `27-Dec-26` (Sun) | 🟢 Done | Modules & Packages (`017`: `import math`, `dir()`/`help()`, `as` Alias, `pip`/`numpy`, Custom Package `__init__.py`, Sub-Packages & `test.py`) |

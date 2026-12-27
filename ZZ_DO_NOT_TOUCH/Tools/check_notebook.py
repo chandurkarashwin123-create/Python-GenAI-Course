@@ -72,9 +72,12 @@ class Report:
         print(f"   → {len(self.errors)} Errors, {len(self.warnings)} Warnings")
 
 
-def check_notebook(path: Path, wip: bool = False) -> Report:
+def check_notebook(path: Path, wip: bool = False, test_mode: bool = False) -> Report:
     rel = path.relative_to(ROOT) if path.is_absolute() and ROOT in path.parents else path
-    r = Report(str(rel) + ("  [WIP mode]" if wip else ""))
+    if "00_Test_Papers" in path.parts:
+        test_mode = True
+    mode_tag = "  [TEST mode]" if test_mode else ("  [WIP mode]" if wip else "")
+    r = Report(str(rel) + mode_tag)
     in_template = "Template" in path.parts and "ZZ_DO_NOT_TOUCH" in path.parts
 
     # 1. Filename convention
@@ -113,7 +116,7 @@ def check_notebook(path: Path, wip: bool = False) -> Report:
             if numbered:
                 r.err(f"Outline bullets mein haath se numbers likhe hain (`{numbered[0]}`) - bullets bina number ke likho.", 0)
             ob = [re.sub(r"^[-*]\s+", "", l.strip()) for l in ol.splitlines() if re.match(r"^\s*[-*]\s+", l)]
-            if [norm_title(b) for b in ob[-2:]] != ["common errors & solutions", "quick revision summary"]:
+            if not test_mode and [norm_title(b) for b in ob[-2:]] != ["common errors & solutions", "quick revision summary"]:
                 r.err("Outline ke last 2 bullets `Common Errors & Solutions` aur `Quick Revision Summary` hone chahiye.", 0)
         if re.search(r"^##\s", first, re.M):
             r.warn("Pehle cell mein topic ka content (`##`) hai - pehle cell mein sirf Title + Intro + Outline hona chahiye.", 0)
@@ -141,9 +144,9 @@ def check_notebook(path: Path, wip: bool = False) -> Report:
         if nums != list(range(1, len(nums) + 1)):
             r.err(f"Section numbering 1,2,3... bina gap ke nahi hai: {nums}")
         titles = [norm_title(t) for _, _, t in sections]
-        if not wip and titles[-1] != "quick revision summary":
+        if not wip and not test_mode and titles[-1] != "quick revision summary":
             r.err(f"Aakhri section `Quick Revision Summary` hona chahiye (abhi: `{sections[-1][2]}`).", sections[-1][0])
-        if not wip and (len(titles) < 2 or titles[-2] != "common errors & solutions"):
+        if not wip and not test_mode and (len(titles) < 2 or titles[-2] != "common errors & solutions"):
             idx = [k for k, t in enumerate(titles) if t == "common errors & solutions"]
             hint = [t for _, _, t in sections if "error" in t.lower()]
             if idx:
@@ -164,7 +167,7 @@ def check_notebook(path: Path, wip: bool = False) -> Report:
 
     # 4. Last cell: summary table + trailing ---
     last = src(cells[-1]).strip()
-    if not wip and not last.endswith("---"):
+    if not wip and not test_mode and not last.endswith("---"):
         r.err("Aakhri cell `---` par khatam hona chahiye.", len(cells) - 1)
     if not wip and "Quick Revision" in last:
         rows = [l for l in last.splitlines() if l.strip().startswith("|")]
@@ -243,6 +246,17 @@ def check_notebook(path: Path, wip: bool = False) -> Report:
             r.err("Common Errors section mein koi live `# ❌` error code cell nahi mila.", start)
         if not (has_ok_md and has_ok_code):
             r.err("Common Errors ke end mein `### ✅ ... (Solutions)` markdown + `# ✅` working code cell chahiye.", start)
+
+    # 7. Test paper mode: har topic section mein >= 5 code cells (questions) hone chahiye
+    if test_mode and sections:
+        for idx_s, (s_cell, _, s_title) in enumerate(sections):
+            nt = norm_title(s_title)
+            if nt in ("common errors & solutions", "quick revision summary"):
+                continue
+            s_end = sections[idx_s + 1][0] if idx_s + 1 < len(sections) else len(cells)
+            q_codes = sum(1 for c in cells[s_cell:s_end] if c["cell_type"] == "code")
+            if q_codes < 5:
+                r.err(f"Test paper section `{s_title}` mein sirf {q_codes} question cells hain (kam se kam 5 chahiye).", s_cell)
     return r
 
 
@@ -355,6 +369,8 @@ def main():
     ap.add_argument("--all", action="store_true", help="Saari course notebooks check karo")
     ap.add_argument("--wip", action="store_true",
                     help="Kaam chal raha hai (topics add ho rahe hain): 'last 2 sections', Outline-count, last-cell checks skip. Notebook complete hone par bina --wip ke chalao.")
+    ap.add_argument("--test", action="store_true",
+                    help="Practice Test Paper mode (TEST_RULEBOOK.md): har topic mein >= 5 questions check karo.")
     ap.add_argument("--readme", action="store_true", help="README ka tracker/links bhi check karo")
     a = ap.parse_args()
 
@@ -371,7 +387,7 @@ def main():
         if not t.exists():
             print(f"❌ File nahi mili: {t}")
             return 2
-        reports.append(check_notebook(t.resolve(), wip=a.wip))
+        reports.append(check_notebook(t.resolve(), wip=a.wip, test_mode=a.test))
     if a.readme:
         reports.append(check_readme())
 
