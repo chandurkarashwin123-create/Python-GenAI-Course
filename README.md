@@ -144,11 +144,12 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | 015 | [015_Map_Function.ipynb](./04_Functions_In_Python/015_Map_Function.ipynb) | `map()` Basics & Lazy Loading, `map()` + `lambda`, Multiple Iterables, Built-ins (`int`, `str.upper`), List of Dicts | 25–26 Dec 2026 | ✅ Done |
 | 016 | [016_Filter_Function.ipynb](./04_Functions_In_Python/016_Filter_Function.ipynb) | `filter()` Basics & Lazy Loading, `filter()` + `lambda`, Multiple Conditions (`and`), List of Dicts | 26 Dec 2026 | ✅ Done |
 
-**`05_Importing, Creating Modules And Packages/`:**
+**`05_Importing_Creating_Modules_And_Packages/`:**
 
 | # | Notebook File | Topics Covered | Date (Milestone) | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| 017 | [017_Importing_Modules_and_Packages.ipynb](./05_Importing,%20Creating%20Modules%20And%20Packages/017_Importing_Modules_and_Packages.ipynb) | `import math`, `dir()`/`help()`, Alias (`as`), `pip`/`numpy`, Custom Package (`__init__.py`), Sub-Packages & `test.py` | 26–27 Dec 2026 | ✅ Done |
+| 017 | [017_Importing_Modules_and_Packages.ipynb](./05_Importing_Creating_Modules_And_Packages/017_Importing_Modules_and_Packages.ipynb) | `import math`, `dir()`/`help()`, Alias (`as`), `pip`/`numpy`, Custom Package (`__init__.py`), Sub-Packages & `test.py` | 26–27 Dec 2026 | ✅ Done |
+| 018 | [018_Standard_Library_Overview.ipynb](./05_Importing_Creating_Modules_And_Packages/018_Standard_Library_Overview.ipynb) | `array`, `math`, `random`, `os` (`mkdir`/`makedirs`), `shutil`, `json`, `csv`, `datetime`, `time`, `re` | 27–29 Dec 2026 | ✅ Done |
 
 **`00_Test_Papers/`:**
 
@@ -158,6 +159,7 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | 002 | [002_Control_Flow_Test_Paper.ipynb](./00_Test_Papers/002_Control_Flow_Test_Paper.ipynb) | Control Flow Test (`006`–`007`: 30 Questions across 6 Topics) | 26 Dec 2026 | ✅ Done |
 | 003 | [003_Data_Structures_Test_Paper.ipynb](./00_Test_Papers/003_Data_Structures_Test_Paper.ipynb) | Data Structures Test (`008`–`011`: 30 Questions across 6 Topics) | 26 Dec 2026 | ✅ Done |
 | 004 | [004_Functions_Test_Paper.ipynb](./00_Test_Papers/004_Functions_Test_Paper.ipynb) | Functions Test (`012`–`016`: 25 Questions across 5 Topics) | 26 Dec 2026 | ✅ Done |
+| 005 | [005_Modules_And_Standard_Library_Test_Paper.ipynb](./00_Test_Papers/005_Modules_And_Standard_Library_Test_Paper.ipynb) | Modules, Packages & Standard Library Test (`017`–`018`: 30 Questions across 6 Topics) | 29 Dec 2026 | ✅ Done |
 
 ---
 
@@ -176,15 +178,15 @@ pip install ipykernel
 
 ## Daily Study Tracker
 
-**Total Study Days:** `7` &nbsp;|&nbsp; **Missed Days:** `1` &nbsp;|&nbsp; **Current Streak:** `3 Days`
+**Total Study Days:** `8` &nbsp;|&nbsp; **Missed Days:** `2` &nbsp;|&nbsp; **Current Streak:** `1 Days`
 
 `🟢 Done` &nbsp; `🔵 Active` &nbsp; `🔴 Missed` &nbsp; `⚪ Upcoming`
 
-### Weekly View — Dec 2026 (Week 4)
+### Weekly View — Dec 2026 – Jan 2027 (Week 5)
 
-| Mon 21 | Tue 22 | Wed 23 | Thu 24 | Fri 25 | Sat 26 | Sun 27 |
+| Mon 28 | Tue 29 | Wed 30 | Thu 31 | Fri 1 | Sat 2 | Sun 3 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟢 Done | 🟢 Done | 🟢 Done | 🔴 Missed | 🟢 Done | 🟢 Done | 🟢 Done |
+| 🔴 Missed | 🟢 Done | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming |
 
 ### Daily Log
 
@@ -198,3 +200,5 @@ pip install ipykernel
 | `25-Dec-26` (Fri) | 🟢 Done | Lambda Functions (`014`: Syntax, Single/Multiple Params, `map()` & Lazy Loading) |
 | `26-Dec-26` (Sat) | 🟢 Done | `map()` Function (`015`: Basics, `lambda`, Multiple Iterables, Built-ins `int`/`str.upper`, List of Dicts), `filter()` Function (`016`: Basics, `lambda`, Multiple Conditions `and`, List of Dicts), Practice Test Papers (`00_Test_Papers`: `001`–`004` for Modules `01`–`04`) |
 | `27-Dec-26` (Sun) | 🟢 Done | Modules & Packages (`017`: `import math`, `dir()`/`help()`, `as` Alias, `pip`/`numpy`, Custom Package `__init__.py`, Sub-Packages & `test.py`) |
+| `28-Dec-26` (Mon) | 🔴 Missed | — |
+| `29-Dec-26` (Tue) | 🟢 Done | Standard Library Overview (`018`: `array`, `math`, `random`, `os`, `shutil`, `json`, `csv`, `datetime`, `time`, `re`), Test Paper (`00_Test_Papers`: `005` for Module `05`) |

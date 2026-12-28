@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: bold; }
+      .sub { fill: #9cdcfe; font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: bold; }
+      .box-blue { fill: #252526; stroke: #569cd6; stroke-width: 2.5; rx: 10; }
+      .box-orange { fill: #252526; stroke: #ce9178; stroke-width: 2.5; rx: 10; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 10; }
+      .lbl { fill: #dcdcaa; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; }
+      .fn { fill: #4fc1ff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; font-weight: bold; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; }
+      .line { stroke: #9cdcfe; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="880" height="360" class="bg"/>
+  <text x="440" y="34" text-anchor="middle" class="title">JSON aur CSV kaise kaam karte hain?</text>
+
+  <!-- JSON -->
+  <text x="30" y="72" class="sub">1. JSON (Dict &lt;-&gt; Text)</text>
+
+  <rect x="30" y="86" width="210" height="82" class="box-blue"/>
+  <text x="135" y="114" text-anchor="middle" class="lbl">Python Dict</text>
+  <text x="135" y="146" text-anchor="middle" class="code">{"name": "Ram"}</text>
+
+  <line x1="246" y1="127" x2="318" y2="127" class="line"/>
+  <text x="282" y="114" text-anchor="middle" class="fn">dumps()</text>
+  <text x="282" y="148" text-anchor="middle" class="hint">Text banao</text>
+
+  <rect x="326" y="86" width="225" height="82" class="box-orange"/>
+  <text x="438" y="114" text-anchor="middle" class="lbl">JSON Text (String)</text>
+  <text x="438" y="146" text-anchor="middle" class="code">'{"name": "Ram"}'</text>
+
+  <line x1="557" y1="127" x2="629" y2="127" class="line"/>
+  <text x="593" y="114" text-anchor="middle" class="fn">loads()</text>
+  <text x="593" y="148" text-anchor="middle" class="hint">Dict banao</text>
+
+  <rect x="637" y="86" width="210" height="82" class="box-green"/>
+  <text x="742" y="114" text-anchor="middle" class="lbl">Wapas Dict</text>
+  <text x="742" y="146" text-anchor="middle" class="code">{"name": "Ram"}</text>
+
+  <!-- CSV -->
+  <text x="30" y="216" class="sub">2. CSV (List &lt;-&gt; Excel File)</text>
+
+  <rect x="30" y="230" width="210" height="90" class="box-blue"/>
+  <text x="135" y="258" text-anchor="middle" class="lbl">Python List</text>
+  <text x="135" y="286" text-anchor="middle" class="code">["Ram", 32]</text>
+
+  <line x1="246" y1="275" x2="318" y2="275" class="line"/>
+  <text x="282" y="262" text-anchor="middle" class="fn">writer</text>
+  <text x="282" y="296" text-anchor="middle" class="hint">File mein likho</text>
+
+  <rect x="326" y="230" width="225" height="90" class="box-green"/>
+  <text x="438" y="258" text-anchor="middle" class="lbl">example.csv</text>
+  <text x="438" y="284" text-anchor="middle" class="code">name,age</text>
+  <text x="438" y="306" text-anchor="middle" class="code">Ram,32</text>
+
+  <line x1="557" y1="275" x2="629" y2="275" class="line"/>
+  <text x="593" y="262" text-anchor="middle" class="fn">reader</text>
+  <text x="593" y="296" text-anchor="middle" class="hint">File padho</text>
+
+  <rect x="637" y="230" width="210" height="90" class="box-blue"/>
+  <text x="742" y="258" text-anchor="middle" class="lbl">Wapas List</text>
+  <text x="742" y="286" text-anchor="middle" class="code">['Ram', '32']</text>
+</svg>
