@@ -151,6 +151,12 @@ LangChain ki main libraries (`langchain-core`, `langchain-community`, aur LangCh
 | 017 | [017_Importing_Modules_and_Packages.ipynb](./05_Importing_Creating_Modules_And_Packages/017_Importing_Modules_and_Packages.ipynb) | `import math`, `dir()`/`help()`, Alias (`as`), `pip`/`numpy`, Custom Package (`__init__.py`), Sub-Packages & `test.py` | 26–27 Dec 2026 | ✅ Done |
 | 018 | [018_Standard_Library_Overview.ipynb](./05_Importing_Creating_Modules_And_Packages/018_Standard_Library_Overview.ipynb) | `array`, `math`, `random`, `os` (`mkdir`/`makedirs`), `shutil`, `json`, `csv`, `datetime`, `time`, `re` | 27–29 Dec 2026 | ✅ Done |
 
+**`06_File_Handling_In_Python/`:**
+
+| # | Notebook File | Topics Covered | Date (Milestone) | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 019 | [019_File_Operations.ipynb](./06_File_Handling_In_Python/019_File_Operations.ipynb) | Reading (`r`, `.read()`, `.strip()`), Writing/Appending (`w`, `a`, `writelines()`), Binary (`wb`, `rb`), `w+` & `seek(0)`, Copy & Word Count, Errors & Summary | 30 Dec 2026 | ✅ Done |
+
 **`00_Test_Papers/`:**
 
 | # | Notebook File | Topics Covered | Date (Milestone) | Status |
@@ -178,7 +184,7 @@ pip install ipykernel
 
 ## Daily Study Tracker
 
-**Total Study Days:** `8` &nbsp;|&nbsp; **Missed Days:** `2` &nbsp;|&nbsp; **Current Streak:** `1 Days`
+**Total Study Days:** `9` &nbsp;|&nbsp; **Missed Days:** `2` &nbsp;|&nbsp; **Current Streak:** `2 Days`
 
 `🟢 Done` &nbsp; `🔵 Active` &nbsp; `🔴 Missed` &nbsp; `⚪ Upcoming`
 
@@ -186,7 +192,7 @@ pip install ipykernel
 
 | Mon 28 | Tue 29 | Wed 30 | Thu 31 | Fri 1 | Sat 2 | Sun 3 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 🔴 Missed | 🟢 Done | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming |
+| 🔴 Missed | 🟢 Done | 🟢 Done | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming | ⚪ Upcoming |
 
 ### Daily Log
 
@@ -202,3 +208,4 @@ pip install ipykernel
 | `27-Dec-26` (Sun) | 🟢 Done | Modules & Packages (`017`: `import math`, `dir()`/`help()`, `as` Alias, `pip`/`numpy`, Custom Package `__init__.py`, Sub-Packages & `test.py`) |
 | `28-Dec-26` (Mon) | 🔴 Missed | — |
 | `29-Dec-26` (Tue) | 🟢 Done | Standard Library Overview (`018`: `array`, `math`, `random`, `os`, `shutil`, `json`, `csv`, `datetime`, `time`, `re`), Test Paper (`00_Test_Papers`: `005` for Module `05`) |
+| `30-Dec-26` (Wed) | 🟢 Done | File Handling in Python (`019`: Reading `r`/`.read()`/`.strip()`, Writing/Appending `w`/`a`/`writelines()`, Binary `wb`/`rb`, `w+` & `seek(0)`, Copy & Word Count, Errors & Summary) |

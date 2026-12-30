@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .box-blue { fill: #252526; stroke: #569cd6; stroke-width: 2.5; rx: 10; }
+      .box-orange { fill: #252526; stroke: #ce9178; stroke-width: 2.5; rx: 10; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 10; }
+      .lbl { fill: #dcdcaa; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; }
+      .line { stroke: #9cdcfe; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="840" height="200" class="bg"/>
+  <text x="420" y="34" text-anchor="middle" class="title">Point 1: open() aur .read() kaise kaam karte hain?</text>
+
+  <rect x="32" y="60" width="215" height="106" class="box-blue"/>
+  <text x="139" y="90" text-anchor="middle" class="lbl">1. File (Hard Disk)</text>
+  <text x="139" y="118" text-anchor="middle" class="code">example.txt</text>
+  <text x="139" y="144" text-anchor="middle" class="hint">Aapki diary file</text>
+
+  <line x1="254" y1="113" x2="306" y2="113" class="line"/>
+
+  <rect x="314" y="60" width="215" height="106" class="box-orange"/>
+  <text x="421" y="90" text-anchor="middle" class="lbl">2. open("r")</text>
+  <text x="421" y="118" text-anchor="middle" class="code">File Object (file)</text>
+  <text x="421" y="144" text-anchor="middle" class="hint">Bridge khola (Read only)</text>
+
+  <line x1="536" y1="113" x2="588" y2="113" class="line"/>
+
+  <rect x="596" y="60" width="212" height="106" class="box-green"/>
+  <text x="702" y="90" text-anchor="middle" class="lbl">3. file.read()</text>
+  <text x="702" y="118" text-anchor="middle" class="code">content (str)</text>
+  <text x="702" y="144" text-anchor="middle" class="hint">Poori file ek string mein</text>
+</svg>
+

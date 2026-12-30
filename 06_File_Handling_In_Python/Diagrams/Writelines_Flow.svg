@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .box-blue { fill: #252526; stroke: #569cd6; stroke-width: 2.5; rx: 10; }
+      .box-orange { fill: #252526; stroke: #ce9178; stroke-width: 2.5; rx: 10; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 10; }
+      .lbl { fill: #dcdcaa; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 13px; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; }
+      .line { stroke: #9cdcfe; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="840" height="200" class="bg"/>
+  <text x="420" y="34" text-anchor="middle" class="title">Point 3: writelines() kaise kaam karta hai?</text>
+
+  <rect x="32" y="60" width="225" height="106" class="box-blue"/>
+  <text x="144" y="88" text-anchor="middle" class="lbl">1. List of Lines</text>
+  <text x="144" y="116" text-anchor="middle" class="code">["First\n", "Second\n"]</text>
+  <text x="144" y="144" text-anchor="middle" class="hint">Kai strings ek list mein</text>
+
+  <line x1="264" y1="113" x2="310" y2="113" class="line"/>
+
+  <rect x="318" y="60" width="215" height="106" class="box-orange"/>
+  <text x="425" y="88" text-anchor="middle" class="lbl">2. file.writelines(lines)</text>
+  <text x="425" y="116" text-anchor="middle" class="code">Ek saath likhta hai</text>
+  <text x="425" y="144" text-anchor="middle" class="hint">Loop lagane ki zaroorat nahi</text>
+
+  <line x1="540" y1="113" x2="586" y2="113" class="line"/>
+
+  <rect x="594" y="60" width="214" height="106" class="box-green"/>
+  <text x="701" y="88" text-anchor="middle" class="lbl">3. File Updated</text>
+  <text x="701" y="116" text-anchor="middle" class="code">First + Second</text>
+  <text x="701" y="144" text-anchor="middle" class="hint">Saari lines file mein add!</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230">
+  <defs>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .box-red { fill: #252526; stroke: #f44747; stroke-width: 2.5; rx: 10; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 10; }
+      .lbl-red { fill: #f48771; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .lbl-green { fill: #4ec9b0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; }
+      .gap { fill: #858585; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-style: italic; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; }
+    </style>
+  </defs>
+
+  <rect width="840" height="230" class="bg"/>
+  <text x="420" y="34" text-anchor="middle" class="title">Point 2: Bina .strip() vs .strip() ka Farq</text>
+
+  <!-- Left: Without strip -->
+  <rect x="34" y="56" width="370" height="146" class="box-red"/>
+  <text x="219" y="84" text-anchor="middle" class="lbl-red">Bina .strip() (Extra Khali Line)</text>
+  <text x="64" y="116" class="code">Line 1: Hello! How are you?</text>
+  <text x="64" y="138" class="gap">(beech mein extra \n khali line)</text>
+  <text x="64" y="160" class="code">Line 2: My name is Ram.</text>
+  <text x="219" y="188" text-anchor="middle" class="lbl-red">File ka \n + print() ka Enter</text>
+
+  <!-- Right: With strip -->
+  <rect x="436" y="56" width="370" height="146" class="box-green"/>
+  <text x="621" y="84" text-anchor="middle" class="lbl-green">.strip() ke Saath (Bilkul Saaf)</text>
+  <text x="466" y="118" class="code">Line 1: Hello! How are you?</text>
+  <text x="466" y="146" class="code">Line 2: My name is Ram.</text>
+  <text x="621" y="188" text-anchor="middle" class="hint">.strip() ne chhupa hua \n hata diya!</text>
+</svg>

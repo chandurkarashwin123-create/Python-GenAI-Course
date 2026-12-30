@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230">
+  <defs>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .box-red { fill: #252526; stroke: #f44747; stroke-width: 2.5; rx: 10; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 10; }
+      .lbl-red { fill: #f48771; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .lbl-green { fill: #4ec9b0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; }
+      .cursor { fill: #dcdcaa; font-family: Consolas, 'Courier New', monospace; font-size: 14px; font-weight: bold; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; }
+    </style>
+  </defs>
+
+  <rect width="840" height="230" class="bg"/>
+  <text x="420" y="34" text-anchor="middle" class="title">w+ Mode mein file.seek(0) Kyun Zaroori Hai?</text>
+
+  <rect x="34" y="56" width="370" height="146" class="box-red"/>
+  <text x="219" y="84" text-anchor="middle" class="lbl-red">Bina seek(0) (Khali Output)</text>
+  <text x="64" y="116" class="code">Hello World! New Line <tspan class="cursor">|</tspan></text>
+  <text x="64" y="142" class="hint">Cursor aakhir mein hai → .read() = ""</text>
+  <text x="219" y="184" text-anchor="middle" class="lbl-red">Aage kuch likha hi nahi hai!</text>
+
+  <rect x="436" y="56" width="370" height="146" class="box-green"/>
+  <text x="621" y="84" text-anchor="middle" class="lbl-green">file.seek(0) ke Saath (Poora Output)</text>
+  <text x="466" y="116" class="code"><tspan class="cursor">|</tspan> Hello World! New Line</text>
+  <text x="466" y="142" class="hint">Cursor shuru (0) par aaya → .read() = Poora!</text>
+  <text x="621" y="184" text-anchor="middle" class="hint">seek(0) cursor ko shuru par le jaata hai</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230">
+  <defs>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .box-orange { fill: #252526; stroke: #ce9178; stroke-width: 2.5; rx: 10; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 10; }
+      .lbl-orange { fill: #ce9178; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .lbl-green { fill: #4ec9b0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; }
+      .old { fill: #858585; font-family: Consolas, 'Courier New', monospace; font-size: 13px; text-decoration: line-through; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; }
+    </style>
+  </defs>
+
+  <rect width="840" height="230" class="bg"/>
+  <text x="420" y="34" text-anchor="middle" class="title">"w" (Write) vs "a" (Append) ka Farq</text>
+
+  <rect x="34" y="56" width="370" height="146" class="box-orange"/>
+  <text x="219" y="84" text-anchor="middle" class="lbl-orange">"w" Mode (Overwrite)</text>
+  <text x="64" y="114" class="old">Purana text (mit gaya!)</text>
+  <text x="64" y="142" class="code">Hello World!</text>
+  <text x="219" y="184" text-anchor="middle" class="lbl-orange">Purana data mita kar naya likhta hai</text>
+
+  <rect x="436" y="56" width="370" height="146" class="box-green"/>
+  <text x="621" y="84" text-anchor="middle" class="lbl-green">"a" Mode (Append)</text>
+  <text x="466" y="114" class="code">Hello World! (safe hai)</text>
+  <text x="466" y="142" class="code">+ Nayi line neeche judi!</text>
+  <text x="621" y="184" text-anchor="middle" class="hint">Purana data rakh kar neeche jodta hai</text>
+</svg>

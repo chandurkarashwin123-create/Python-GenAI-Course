@@ -2,7 +2,7 @@
 
 > 🔒 **Yeh file `ZZ_DO_NOT_TOUCH/` folder mein hai. AI isse (ya is folder ki kisi bhi file ya `AGENTS.md` ko) kabhi edit nahi karega — sirf tab, jab user ke message mein exact phrase `RULEBOOK UNLOCK` likha ho.**
 
-> **Last updated:** 23 Dec 2026 (v2.3) | **Repo:** `GenAiCourse` | **Student:** Ashwin (Python bilkul zero se seekh raha hai, English kamzor hai)
+> **Last updated:** 30 Dec 2026 (v2.3) | **Repo:** `GenAiCourse` | **Student:** Ashwin (Python bilkul zero se seekh raha hai, English kamzor hai)
 
 Yeh rulebook batati hai ki is repo mein **har notebook (`.ipynb`) aur har note kaise banega**. Isme **MUST** = zaroor karna, **NEVER** = bilkul nahi karna.
 
@@ -115,7 +115,9 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 - **Code ke upar markdown mein 3 cheezein** (jitni lagu hon):
   - **Kaam:** Yeh code kya karta hai (1 line).
   - **Flow (Step-by-Step):** Numbered steps — pehle kya, phir kya, loop kitni baar chala. Bade programs (loop, nested, comprehension, function) mein **zaroori**.
-  - **Output kyun aaya:** Jahan output seedha samajh na aaye (jaise `[::-1]`, `//`, `%`).
+  - **Line-by-Line Breakdown (Har Line, Har Shabd):** Code cell ki **har ek line** (koi `print(...)` ya helper line skip **NEVER**) ko tukde-tukde mein samjhao — function/method **asal mein karta kya hai** (sirf parameters nahi, balki uska asli kaam, jaise `open()` hard disk se connection/File Object banata hai) aur **har variable/parameter** (`i`, `line`, `start=1`, `f"..."`, `.strip()`) ka exact role likho.
+  - **No Revision Links:** Purani notebooks ke bracket links (`007_Loops.ipynb`, `008_Lists.ipynb`) **NEVER** lagane — concept ko wahin seedhe aur simple shabdon mein samjhao.
+  - **Output kyun aaya & Visible Difference:** Jahan output seedha samajh na aaye (jaise `[::-1]`, `//`, `%`) wahan reason likho; aur agar ek hi topic mein 2 tarike dikhaye jayein (jaise bina `.strip()` vs `.strip()`), to **dono ka output alag aur saaf dikhna chahiye** (same output repeat **NEVER**).
 - Chhota code (1–3 line) mein comments hi kaafi hain.
 - **Pair Rule:** Har point ka explanation (markdown) → **turant uska apna code cell**. 2–3 points ek code cell mein **dump NEVER**. Koi code cell kisi heading se pehle **NEVER**.
 - Naya syntax jo pehle nahi sikha (jaise `f"..."`) example mein aaye to **1 line mein samjhao**.
@@ -165,9 +167,13 @@ Har important concept mein yeh order rakho (notes mein "Level 1/2/3" jaise label
 - Andar `### Point 1`, `### Point 2`... **har point alag markdown cell + alag code cell.**
 - Section ke shuru mein **Kahani** (2.4) aur **Python se Connection**.
 
-### 3.3 Visual Diagrams
-- `Diagrams/` subfolder mein save karo; file ke naam mein **space nahi** (`Diagrams/MyDiagram.png`).
-- Markdown mein forward slash `/`: `![naam](Diagrams/MyDiagram.png)`. File sach mein maujood honi chahiye (checker dekhta hai).
+### 3.3 Visual Diagrams (SVG / PNG Rules)
+- **1 Concept / 1 Point = 1 Simple SVG:** Ek hi SVG mein 2 alag-alag topics/points kabhi mat bharo — har point ke paas apna chhota, simple SVG ho taaki **10th-class student** ek nazar mein samajh sake!
+- **Comparison Exception:** Sirf tab ek SVG mein 2 side-by-side boxes rakho jab dono ka seedha farq/comparison dikhana ho (jaise `Bina .strip()` vs `.strip()`).
+- **Multiple SVGs Allowed:** Ek notebook ya ek topic ke andar jitne points hon, utne alag-alag SVGs bana kar embed kar sakte hain.
+- **Design Standard:** Dark-mode background (`#1e1e1e`), bade aur saaf fonts, aur simple Hinglish labels — bina extra clutter ke.
+- **Path & Naming:** `<Folder>/Diagrams/` subfolder mein save karo; file ke naam mein **space nahi** (`Diagrams/Open_And_Read.svg` ya `Diagrams/MyDiagram.png`).
+- **Markdown Link:** Forward slash `/` use karo: `![naam](Diagrams/Open_And_Read.svg)`. File sach mein maujood honi chahiye (checker dekhta hai).
 
 ### 3.4 Common Errors & Solutions (Heading exactly `## N. Common Errors & Solutions`)
 1. Har error ke liye alag `### Error k: <ErrorName> (1 line mein kyun aaya)` markdown cell.
@@ -340,6 +346,7 @@ new script: <script.txt> | folder: <01_Basic_Python>  — isme add karna
 
 ## 12. Changelog
 
+- **v2.3 (30 Dec 2026):** Section 2.6 mein Deep Line-by-Line Breakdown (har line + har function kya karta hai, bina revision links ke), examples mein visible difference; Section 3.3 ko proper **Visual Diagrams (SVG / PNG Rules)** section banaya (`1 Concept = 1 Simple SVG`, multiple SVGs allowed, 10th-class clarity).
 - **v2.3 (23 Dec 2026):** Paison/currency ke examples mein hamesha Indian Rupees (`₹`) aur Indian pricing flow use karna (`$` nahi) — Section 2.4.
 - **v2.3 (22 Dec 2026):** `script.txt` root level par hi rehti hai (`.gitignore` mein, move/delete mana); concept samjhane ke liye inline live error cell (`# ❌`) usi point par rakhna allowed hai (Rule 3.4.5); examples mein user/insaan ke naam Hindu bhagwano ke naam hi honge (Section 2.4).
 - **v2.3 (20 Dec 2026):** Step 4 automatic: `Common Errors & Solutions` + `Quick Revision Summary` dono ban-te hi README `✅ Done` + Daily Tracker khud update (bina poochhe), phir Completion Message (Git push suggestion; push user ke kehne par).

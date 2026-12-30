@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="820" height="340" rx="14" fill="#1e1e1e"/>
+  <text x="410" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">readlines(), line.split() &amp; len(line) Kaise Ginte Hain?</text>
+
+  <!-- Step 1: file.readlines() -->
+  <rect x="30" y="58" width="230" height="245" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="145" y="84" text-anchor="middle" fill="#569cd6" font-size="14" font-weight="bold">1. file.readlines()</text>
+  <text x="145" y="104" text-anchor="middle" fill="#cccccc" font-size="12">Har line ko list mein rakhta hai</text>
+
+  <rect x="48" y="122" width="194" height="44" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="58" y="140" fill="#ce9178" font-size="12" font-family="Consolas, monospace">"Hello! How are you?\n"</text>
+  <text x="58" y="157" fill="#9cdcfe" font-size="11">Line 1</text>
+
+  <rect x="48" y="176" width="194" height="44" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="58" y="194" fill="#ce9178" font-size="12" font-family="Consolas, monospace">"My name is Ram.\n"</text>
+  <text x="58" y="211" fill="#9cdcfe" font-size="11">Line 2</text>
+
+  <rect x="48" y="230" width="194" height="44" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="58" y="248" fill="#ce9178" font-size="12" font-family="Consolas, monospace">"Welcome to Python.\n"</text>
+  <text x="58" y="265" fill="#9cdcfe" font-size="11">Line 3</text>
+
+  <text x="145" y="293" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">len(lines) = 3 Lines</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="264" y1="180" x2="294" y2="180" stroke="#dcdcaa" stroke-width="2.5"/>
+  <polygon points="294,174 306,180 294,186" fill="#dcdcaa"/>
+
+  <!-- Step 2: line.split() -->
+  <rect x="310" y="58" width="230" height="245" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="425" y="84" text-anchor="middle" fill="#dcdcaa" font-size="14" font-weight="bold">2. line.split() (Words)</text>
+  <text x="425" y="104" text-anchor="middle" fill="#cccccc" font-size="12">Space se tod kar words ginta hai</text>
+
+  <rect x="328" y="122" width="194" height="44" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="336" y="140" fill="#ce9178" font-size="11" font-family="Consolas, monospace">['Hello!', 'How', 'are', 'you?']</text>
+  <text x="336" y="157" fill="#dcdcaa" font-size="11">4 words</text>
+
+  <rect x="328" y="176" width="194" height="44" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="336" y="194" fill="#ce9178" font-size="11" font-family="Consolas, monospace">['My', 'name', 'is', 'Ram.']</text>
+  <text x="336" y="211" fill="#dcdcaa" font-size="11">4 words</text>
+
+  <rect x="328" y="230" width="194" height="44" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="336" y="248" fill="#ce9178" font-size="11" font-family="Consolas, monospace">['Welcome', 'to', 'Python.']</text>
+  <text x="336" y="265" fill="#dcdcaa" font-size="11">3 words</text>
+
+  <text x="425" y="293" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">Total = 4 + 4 + 3 = 11 Words</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="544" y1="180" x2="574" y2="180" stroke="#c586c0" stroke-width="2.5"/>
+  <polygon points="574,174 586,180 574,186" fill="#c586c0"/>
+
+  <!-- Step 3: len(line) -->
+  <rect x="590" y="58" width="200" height="245" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2"/>
+  <text x="690" y="84" text-anchor="middle" fill="#c586c0" font-size="14" font-weight="bold">3. len(line) (Chars)</text>
+  <text x="690" y="104" text-anchor="middle" fill="#cccccc" font-size="12">Har akshar + space + \n ginta hai</text>
+
+  <rect x="608" y="122" width="164" height="44" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="618" y="141" fill="#9cdcfe" font-size="12" font-family="Consolas, monospace">len(Line 1) = 20</text>
+  <text x="618" y="157" fill="#888888" font-size="11">(letters + spaces + \n)</text>
+
+  <rect x="608" y="176" width="164" height="44" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="618" y="195" fill="#9cdcfe" font-size="12" font-family="Consolas, monospace">len(Line 2) = 16</text>
+  <text x="618" y="211" fill="#888888" font-size="11">(letters + spaces + \n)</text>
+
+  <rect x="608" y="230" width="164" height="44" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="618" y="249" fill="#9cdcfe" font-size="12" font-family="Consolas, monospace">len(Line 3) = 19</text>
+  <text x="618" y="265" fill="#888888" font-size="11">(letters + spaces + \n)</text>
+
+  <text x="690" y="293" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">Total = 55 Characters</text>
+</svg>
