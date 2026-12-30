@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: bold; }
+      .box-blue { fill: #252526; stroke: #569cd6; stroke-width: 2.5; rx: 10; }
+      .box-yellow { fill: #252526; stroke: #dcdcaa; stroke-width: 2.5; rx: 10; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 10; }
+      .lbl { fill: #9cdcfe; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; }
+      .line { stroke: #9cdcfe; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="880" height="220" class="bg"/>
+  <text x="440" y="36" text-anchor="middle" class="title">datetime.now() aur timedelta (Aaj se Kal Nikalna)</text>
+
+  <rect x="40" y="74" width="225" height="106" class="box-blue"/>
+  <text x="152" y="104" text-anchor="middle" class="lbl">Aaj (now)</text>
+  <text x="152" y="134" text-anchor="middle" class="code">datetime.now()</text>
+  <text x="152" y="162" text-anchor="middle" class="hint">Jaise: 28 Dec</text>
+
+  <line x1="272" y1="127" x2="332" y2="127" class="line"/>
+
+  <rect x="340" y="74" width="205" height="106" class="box-yellow"/>
+  <text x="442" y="104" text-anchor="middle" class="lbl">Din ka Fark</text>
+  <text x="442" y="134" text-anchor="middle" class="code">- timedelta(days=1)</text>
+  <text x="442" y="162" text-anchor="middle" class="hint">1 din peeche jao</text>
+
+  <line x1="552" y1="127" x2="612" y2="127" class="line"/>
+
+  <rect x="620" y="74" width="220" height="106" class="box-green"/>
+  <text x="730" y="104" text-anchor="middle" class="lbl">Kal (yesterday)</text>
+  <text x="730" y="134" text-anchor="middle" class="code">now - timedelta(days=1)</text>
+  <text x="730" y="162" text-anchor="middle" class="hint">Result: 27 Dec</text>
+</svg>

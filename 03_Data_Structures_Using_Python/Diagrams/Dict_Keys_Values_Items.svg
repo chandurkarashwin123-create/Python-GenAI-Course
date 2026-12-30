@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="240" rx="14" fill="#1e1e1e"/>
+  <text x="400" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Dictionary Methods: .keys(), .values(), aur .items()</text>
+
+  <!-- Source Dict -->
+  <rect x="35" y="76" width="220" height="118" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="145" y="106" text-anchor="middle" fill="#9cdcfe" font-size="15" font-weight="bold">student Dict</text>
+  <text x="145" y="138" text-anchor="middle" fill="#dcdcaa" font-size="13" font-family="Consolas, monospace">{"name": "Ram",</text>
+  <text x="145" y="160" text-anchor="middle" fill="#dcdcaa" font-size="13" font-family="Consolas, monospace"> "age": 25}</text>
+
+  <!-- Arrows -->
+  <line x1="260" y1="100" x2="345" y2="82" stroke="#4ec9b0" stroke-width="2.2"/>
+  <polygon points="342,76 355,80 345,88" fill="#4ec9b0"/>
+
+  <line x1="260" y1="135" x2="345" y2="135" stroke="#dcdcaa" stroke-width="2.2"/>
+  <polygon points="343,129 355,135 343,141" fill="#dcdcaa"/>
+
+  <line x1="260" y1="170" x2="345" y2="188" stroke="#c586c0" stroke-width="2.2"/>
+  <polygon points="345,182 355,190 342,194" fill="#c586c0"/>
+
+  <!-- 3 Result Boxes -->
+  <rect x="362" y="58" width="400" height="44" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="562" y="85" text-anchor="middle" fill="#4ec9b0" font-size="14" font-family="Consolas, monospace">.keys()   -&gt; ["name", "age"]</text>
+
+  <rect x="362" y="113" width="400" height="44" rx="8" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="562" y="140" text-anchor="middle" fill="#dcdcaa" font-size="14" font-family="Consolas, monospace">.values() -&gt; ["Ram", 25]</text>
+
+  <rect x="362" y="168" width="400" height="44" rx="8" fill="#252526" stroke="#c586c0" stroke-width="2"/>
+  <text x="562" y="195" text-anchor="middle" fill="#c586c0" font-size="14" font-family="Consolas, monospace">.items()  -&gt; [("name","Ram"), ("age",25)]</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="720" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="360" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">break Statement: Loop ko Turant Band Karna (Stop Button)</text>
+  <text x="360" y="56" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">for i in range(10):   if i == 5: break</text>
+
+  <!-- Printed numbers 0..4 -->
+  <rect x="40" y="85" width="52" height="52" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="66" y="117" text-anchor="middle" fill="#4ec9b0" font-size="16" font-family="Consolas, monospace" font-weight="bold">0</text>
+  <rect x="102" y="85" width="52" height="52" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="128" y="117" text-anchor="middle" fill="#4ec9b0" font-size="16" font-family="Consolas, monospace" font-weight="bold">1</text>
+  <rect x="164" y="85" width="52" height="52" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="190" y="117" text-anchor="middle" fill="#4ec9b0" font-size="16" font-family="Consolas, monospace" font-weight="bold">2</text>
+  <rect x="226" y="85" width="52" height="52" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="252" y="117" text-anchor="middle" fill="#4ec9b0" font-size="16" font-family="Consolas, monospace" font-weight="bold">3</text>
+  <rect x="288" y="85" width="52" height="52" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="314" y="117" text-anchor="middle" fill="#4ec9b0" font-size="16" font-family="Consolas, monospace" font-weight="bold">4</text>
+
+  <!-- Arrow to break -->
+  <line x1="342" y1="111" x2="375" y2="111" stroke="#f44747" stroke-width="2.5"/>
+  <polygon points="373,105 384,111 373,117" fill="#f44747"/>
+
+  <!-- Break Box -->
+  <rect x="386" y="76" width="136" height="70" rx="10" fill="#252526" stroke="#f44747" stroke-width="2.5"/>
+  <text x="454" y="104" text-anchor="middle" fill="#f44747" font-size="15" font-family="Consolas, monospace" font-weight="bold">i == 5: break</text>
+  <text x="454" y="128" text-anchor="middle" fill="#ffffff" font-size="12">STOP! Loop Bahar</text>
+
+  <!-- Skipped 6..9 -->
+  <rect x="545" y="85" width="135" height="52" rx="8" fill="#1e1e1e" stroke="#555555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="612" y="109" text-anchor="middle" fill="#777777" font-size="13" font-family="Consolas, monospace">6, 7, 8, 9</text>
+  <text x="612" y="127" text-anchor="middle" fill="#777777" font-size="11">Kabhi nahi chalega</text>
+
+  <text x="360" y="185" text-anchor="middle" fill="#dcdcaa" font-size="13" font-weight="bold">Output: 0, 1, 2, 3, 4  (5 milte hi poora loop khatam)</text>
+</svg>

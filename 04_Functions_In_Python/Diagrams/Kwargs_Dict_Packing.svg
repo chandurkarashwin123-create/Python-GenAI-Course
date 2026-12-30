@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="210" viewBox="0 0 820 210" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4ec9b0"/>
+    </marker>
+    <marker id="arrow-yellow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#dcdcaa"/>
+    </marker>
+  </defs>
+  <rect width="820" height="210" rx="14" fill="#1e1e1e"/>
+  <text x="410" y="32" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">**kwargs: key=value Arguments ek Dictionary mein Pack</text>
+
+  <rect x="28" y="60" width="245" height="115" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2.5"/>
+  <text x="150" y="90" text-anchor="middle" fill="#dcdcaa" font-size="15" font-weight="bold">1. Keyword Call</text>
+  <text x="150" y="120" text-anchor="middle" fill="#ffffff" font-size="13" font-family="Consolas, monospace">info(name="Ram", age=25)</text>
+  <text x="150" y="150" text-anchor="middle" fill="#b5cea8" font-size="12">Naam ke saath values</text>
+
+  <line x1="280" y1="118" x2="322" y2="118" stroke="#9cdcfe" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="330" y="60" width="200" height="115" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2.5"/>
+  <text x="430" y="90" text-anchor="middle" fill="#c586c0" font-size="15" font-weight="bold">2. **kwargs</text>
+  <text x="430" y="120" text-anchor="middle" fill="#ffffff" font-size="13" font-family="Consolas, monospace">def info(**kwargs):</text>
+  <text x="430" y="150" text-anchor="middle" fill="#b5cea8" font-size="12">Double star (**) = Dict</text>
+
+  <line x1="538" y1="118" x2="580" y2="118" stroke="#9cdcfe" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="588" y="60" width="206" height="115" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2.5"/>
+  <text x="691" y="90" text-anchor="middle" fill="#4ec9b0" font-size="15" font-weight="bold">3. Dictionary</text>
+  <text x="691" y="118" text-anchor="middle" fill="#ce9178" font-size="12" font-family="Consolas, monospace">{'name': 'Ram',</text>
+  <text x="691" y="136" text-anchor="middle" fill="#ce9178" font-size="12" font-family="Consolas, monospace">'age': 25}</text>
+  <text x="691" y="158" text-anchor="middle" fill="#b5cea8" font-size="12">.items() se loop karein</text>
+</svg>

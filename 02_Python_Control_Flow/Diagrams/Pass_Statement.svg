@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="720" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="360" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">pass Statement: Kuch Nahi Karna (Khali Placeholder)</text>
+  <text x="360" y="56" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">for i in range(5):   if i == 3: pass   |   print(i)</text>
+
+  <!-- Step Boxes -->
+  <rect x="45" y="85" width="160" height="70" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="125" y="114" text-anchor="middle" fill="#9cdcfe" font-size="14" font-family="Consolas, monospace">i == 3 mila</text>
+  <text x="125" y="136" text-anchor="middle" fill="#cccccc" font-size="12">if block mein aaya</text>
+
+  <line x1="205" y1="120" x2="255" y2="120" stroke="#dcdcaa" stroke-width="2.5"/>
+  <polygon points="253,114 264,120 253,126" fill="#dcdcaa"/>
+
+  <rect x="265" y="85" width="180" height="70" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="355" y="114" text-anchor="middle" fill="#dcdcaa" font-size="15" font-family="Consolas, monospace" font-weight="bold">pass</text>
+  <text x="355" y="136" text-anchor="middle" fill="#cccccc" font-size="12">Kuch mat karo, aage badho</text>
+
+  <line x1="445" y1="120" x2="495" y2="120" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="493,114 504,120 493,126" fill="#4ec9b0"/>
+
+  <rect x="505" y="85" width="170" height="70" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="590" y="114" text-anchor="middle" fill="#4ec9b0" font-size="14" font-family="Consolas, monospace">print(i)</text>
+  <text x="590" y="136" text-anchor="middle" fill="#cccccc" font-size="12">0, 1, 2, 3, 4 sab print!</text>
+
+  <text x="360" y="190" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">Na loop rukta hai (break nahi), na round skip hota hai (continue nahi)</text>
+</svg>

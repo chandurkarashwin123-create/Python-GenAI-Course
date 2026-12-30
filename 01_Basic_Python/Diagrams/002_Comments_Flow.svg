@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="720" height="200" rx="14" fill="#1e1e1e"/>
+  <text x="360" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Python Comment (#) ko Kaise Dekhta Hai?</text>
+
+  <rect x="36" y="62" width="310" height="106" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="191" y="88" text-anchor="middle" fill="#569cd6" font-size="14" font-weight="bold">Aapka Code</text>
+  <text x="56" y="118" fill="#6a9955" font-size="13" font-family="Consolas, monospace"># Yeh sirf note hai</text>
+  <text x="56" y="146" fill="#dcdcaa" font-size="13" font-family="Consolas, monospace">print("Hello World")</text>
+
+  <line x1="346" y1="115" x2="404" y2="115" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="402,109 412,115 402,121" fill="#4ec9b0"/>
+
+  <rect x="414" y="62" width="270" height="106" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="549" y="88" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">Python ka Output</text>
+  <text x="549" y="118" text-anchor="middle" fill="#858585" font-size="12">(# wali line ignore hui)</text>
+  <text x="549" y="146" text-anchor="middle" fill="#ce9178" font-size="14" font-family="Consolas, monospace">Hello World</text>
+</svg>

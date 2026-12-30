@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="720" height="260" rx="14" fill="#1e1e1e"/>
+  <text x="360" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Nested Loop: Bahari Loop (i) ke Har 1 Round par Andar Loop (j) Poora Chalta Hai</text>
+
+  <!-- Outer i=0 -->
+  <rect x="35" y="65" width="200" height="50" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="135" y="95" text-anchor="middle" fill="#569cd6" font-size="15" font-family="Consolas, monospace" font-weight="bold">Outer i = 0</text>
+  <line x1="235" y1="90" x2="295" y2="90" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="293,84 304,90 293,96" fill="#4ec9b0"/>
+  <rect x="305" y="65" width="380" height="50" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="495" y="95" text-anchor="middle" fill="#dcdcaa" font-size="14" font-family="Consolas, monospace">Inner: (i=0, j=0)  phir  (i=0, j=1)</text>
+
+  <!-- Outer i=1 -->
+  <rect x="35" y="130" width="200" height="50" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="135" y="160" text-anchor="middle" fill="#569cd6" font-size="15" font-family="Consolas, monospace" font-weight="bold">Outer i = 1</text>
+  <line x1="235" y1="155" x2="295" y2="155" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="293,149 304,155 293,161" fill="#4ec9b0"/>
+  <rect x="305" y="130" width="380" height="50" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="495" y="160" text-anchor="middle" fill="#dcdcaa" font-size="14" font-family="Consolas, monospace">Inner: (i=1, j=0)  phir  (i=1, j=1)</text>
+
+  <!-- Outer i=2 -->
+  <rect x="35" y="195" width="200" height="50" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="135" y="225" text-anchor="middle" fill="#569cd6" font-size="15" font-family="Consolas, monospace" font-weight="bold">Outer i = 2</text>
+  <line x1="235" y1="220" x2="295" y2="220" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="293,214 304,220 293,226" fill="#4ec9b0"/>
+  <rect x="305" y="195" width="380" height="50" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="495" y="225" text-anchor="middle" fill="#dcdcaa" font-size="14" font-family="Consolas, monospace">Inner: (i=2, j=0)  phir  (i=2, j=1)</text>
+</svg>

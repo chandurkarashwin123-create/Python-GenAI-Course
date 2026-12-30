@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4ec9b0"/>
+    </marker>
+    <marker id="arrow-yellow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#dcdcaa"/>
+    </marker>
+  </defs>
+  <rect width="820" height="230" rx="14" fill="#1e1e1e"/>
+  <text x="410" y="32" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Default Parameter: def greet(name="Guest")</text>
+
+  <rect x="30" y="58" width="360" height="142" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2.5"/>
+  <text x="210" y="86" text-anchor="middle" fill="#4ec9b0" font-size="15" font-weight="bold">Case 1: Argument Diya</text>
+  <text x="210" y="120" text-anchor="middle" fill="#ffffff" font-size="15" font-family="Consolas, monospace">greet("Krishna")</text>
+  <text x="210" y="148" text-anchor="middle" fill="#9cdcfe" font-size="13">name = "Krishna" use hoga</text>
+  <text x="210" y="180" text-anchor="middle" fill="#ce9178" font-size="14" font-family="Consolas, monospace">Output: Hello Krishna</text>
+
+  <rect x="430" y="58" width="360" height="142" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2.5"/>
+  <text x="610" y="86" text-anchor="middle" fill="#dcdcaa" font-size="15" font-weight="bold">Case 2: Argument Nahi Diya</text>
+  <text x="610" y="120" text-anchor="middle" fill="#ffffff" font-size="15" font-family="Consolas, monospace">greet()</text>
+  <text x="610" y="148" text-anchor="middle" fill="#9cdcfe" font-size="13">Backup value "Guest" use hogi</text>
+  <text x="610" y="180" text-anchor="middle" fill="#ce9178" font-size="14" font-family="Consolas, monospace">Output: Hello Guest</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4ec9b0"/>
+    </marker>
+    <marker id="arrow-yellow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#dcdcaa"/>
+    </marker>
+  </defs>
+  <rect width="820" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="410" y="32" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Purana def Function vs Naya lambda Function</text>
+
+  <rect x="30" y="56" width="360" height="138" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2.5"/>
+  <text x="210" y="84" text-anchor="middle" fill="#569cd6" font-size="15" font-weight="bold">1. Normal def (Multiple Lines)</text>
+  <text x="70" y="116" fill="#ffffff" font-size="14" font-family="Consolas, monospace">def addition(a, b):</text>
+  <text x="90" y="140" fill="#ffffff" font-size="14" font-family="Consolas, monospace">return a + b</text>
+  <text x="210" y="174" text-anchor="middle" fill="#b5cea8" font-size="12">Naam aur return likhna padta hai</text>
+
+  <rect x="430" y="56" width="360" height="138" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2.5"/>
+  <text x="610" y="84" text-anchor="middle" fill="#4ec9b0" font-size="15" font-weight="bold">2. lambda (Sirf 1 Line)</text>
+  <text x="610" y="126" text-anchor="middle" fill="#dcdcaa" font-size="15" font-family="Consolas, monospace">lambda a, b: a + b</text>
+  <text x="610" y="154" text-anchor="middle" fill="#9cdcfe" font-size="13">Bina naam ka chhota function</text>
+  <text x="610" y="176" text-anchor="middle" fill="#b5cea8" font-size="12">Expression khud return hota hai</text>
+</svg>

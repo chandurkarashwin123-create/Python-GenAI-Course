@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="210" rx="14" fill="#1e1e1e"/>
+  <text x="380" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Modulus (%) aur Exponentiation (**)</text>
+
+  <rect x="34" y="58" width="330" height="124" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="199" y="86" text-anchor="middle" fill="#dcdcaa" font-size="15" font-weight="bold">Modulus (% = Remainder)</text>
+  <text x="199" y="120" text-anchor="middle" fill="#9cdcfe" font-size="18" font-family="Consolas, monospace">21 % 5 = 1</text>
+  <text x="199" y="156" text-anchor="middle" fill="#cccccc" font-size="13">5 doston ko 4-4 dekar 1 chocolate bachi</text>
+
+  <rect x="396" y="58" width="330" height="124" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2"/>
+  <text x="561" y="86" text-anchor="middle" fill="#c586c0" font-size="15" font-weight="bold">Exponentiation (** = Power)</text>
+  <text x="561" y="120" text-anchor="middle" fill="#b5cea8" font-size="18" font-family="Consolas, monospace">2 ** 3 = 8</text>
+  <text x="561" y="156" text-anchor="middle" fill="#cccccc" font-size="13">2 ko 3 baar guna: 2 x 2 x 2</text>
+</svg>

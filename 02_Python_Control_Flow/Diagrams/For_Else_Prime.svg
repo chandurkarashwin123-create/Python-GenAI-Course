@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="720" height="240" rx="14" fill="#1e1e1e"/>
+  <text x="360" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">for-else Loop (Prime Number Check): break vs Bina break</text>
+
+  <!-- Left: Check Box -->
+  <rect x="35" y="80" width="210" height="90" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="140" y="110" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">for i in range(2, num):</text>
+  <text x="140" y="132" text-anchor="middle" fill="#ce9178" font-size="13" font-family="Consolas, monospace">if num % i == 0:</text>
+  <text x="140" y="154" text-anchor="middle" fill="#cccccc" font-size="11">Kisi i se divide hua?</text>
+
+  <!-- Top Arrow: Divide hua -> break -->
+  <line x1="245" y1="105" x2="355" y2="82" stroke="#f44747" stroke-width="2.5"/>
+  <polygon points="352,76 365,80 355,88" fill="#f44747"/>
+  <text x="300" y="78" text-anchor="middle" fill="#f44747" font-size="12" font-weight="bold">Haan (Divide hua)</text>
+
+  <rect x="368" y="55" width="315" height="62" rx="10" fill="#252526" stroke="#f44747" stroke-width="2"/>
+  <text x="525" y="80" text-anchor="middle" fill="#f44747" font-size="14" font-weight="bold">break chalega -> else: SKIP hoga</text>
+  <text x="525" y="102" text-anchor="middle" fill="#cccccc" font-size="12">Jaise 6 (2 se divide) -&gt; Prime nahi hai</text>
+
+  <!-- Bottom Arrow: Divide nahi hua -> else -->
+  <line x1="245" y1="145" x2="355" y2="170" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="355,164 365,172 352,176" fill="#4ec9b0"/>
+  <text x="300" y="182" text-anchor="middle" fill="#4ec9b0" font-size="12" font-weight="bold">Nahi (Bina break)</text>
+
+  <rect x="368" y="140" width="315" height="62" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="525" y="165" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">else: chalega -&gt; print(num)</text>
+  <text x="525" y="187" text-anchor="middle" fill="#cccccc" font-size="12">Jaise 7 (kisi se divide nahi) -&gt; Prime hai!</text>
+</svg>

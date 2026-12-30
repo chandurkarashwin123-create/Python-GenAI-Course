@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4ec9b0"/>
+    </marker>
+    <marker id="arrow-yellow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#dcdcaa"/>
+    </marker>
+  </defs>
+  <rect width="820" height="200" rx="14" fill="#1e1e1e"/>
+  <text x="410" y="32" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">filter() on List of Dictionaries: age &gt; 25 Chhan-na</text>
+
+  <rect x="28" y="58" width="260" height="108" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2.5"/>
+  <text x="158" y="86" text-anchor="middle" fill="#dcdcaa" font-size="14" font-weight="bold">1. people List</text>
+  <text x="158" y="114" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Consolas, monospace">{"name":"Ram", "age":32}</text>
+  <text x="158" y="136" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Consolas, monospace">{"name":"Shiva", "age":20}</text>
+
+  <line x1="295" y1="112" x2="337" y2="112" stroke="#9cdcfe" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="345" y="58" width="220" height="108" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2.5"/>
+  <text x="455" y="88" text-anchor="middle" fill="#c586c0" font-size="14" font-weight="bold">2. Filter Condition</text>
+  <text x="455" y="120" text-anchor="middle" fill="#ffffff" font-size="13" font-family="Consolas, monospace">person["age"] &gt; 25</text>
+  <text x="455" y="146" text-anchor="middle" fill="#b5cea8" font-size="12">Ram (32) True, Shiva False</text>
+
+  <line x1="572" y1="112" x2="614" y2="112" stroke="#9cdcfe" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="622" y="58" width="170" height="108" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2.5"/>
+  <text x="707" y="88" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">3. Result</text>
+  <text x="707" y="120" text-anchor="middle" fill="#ce9178" font-size="12" font-family="Consolas, monospace">[{"name":"Ram",..}]</text>
+  <text x="707" y="146" text-anchor="middle" fill="#b5cea8" font-size="12">Poori dict mili</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="210" viewBox="0 0 820 210" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4ec9b0"/>
+    </marker>
+    <marker id="arrow-yellow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#dcdcaa"/>
+    </marker>
+  </defs>
+  <rect width="820" height="210" rx="14" fill="#1e1e1e"/>
+  <text x="410" y="32" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Email Validator (re Module): Sahi Format Check</text>
+
+  <rect x="35" y="62" width="170" height="106" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2.5"/>
+  <text x="120" y="94" text-anchor="middle" fill="#dcdcaa" font-size="14" font-weight="bold">1. Username</text>
+  <text x="120" y="124" text-anchor="middle" fill="#ffffff" font-size="14" font-family="Consolas, monospace">ram123</text>
+  <text x="120" y="150" text-anchor="middle" fill="#b5cea8" font-size="12">[a-zA-Z0-9_.+-]+</text>
+
+  <rect x="225" y="62" width="90" height="106" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2.5"/>
+  <text x="270" y="94" text-anchor="middle" fill="#c586c0" font-size="14" font-weight="bold">2. @</text>
+  <text x="270" y="126" text-anchor="middle" fill="#ffffff" font-size="18" font-family="Consolas, monospace">@</text>
+  <text x="270" y="150" text-anchor="middle" fill="#b5cea8" font-size="12">Zaroori</text>
+
+  <rect x="335" y="62" width="175" height="106" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2.5"/>
+  <text x="422" y="94" text-anchor="middle" fill="#dcdcaa" font-size="14" font-weight="bold">3. Domain</text>
+  <text x="422" y="124" text-anchor="middle" fill="#ffffff" font-size="14" font-family="Consolas, monospace">gmail.com</text>
+  <text x="422" y="150" text-anchor="middle" fill="#b5cea8" font-size="12">domain + .ext</text>
+
+  <line x1="518" y1="115" x2="565" y2="115" stroke="#9cdcfe" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="573" y="62" width="215" height="106" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2.5"/>
+  <text x="680" y="94" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">re.match() Result</text>
+  <text x="680" y="124" text-anchor="middle" fill="#4ec9b0" font-size="14" font-family="Consolas, monospace">True  (Valid)</text>
+  <text x="680" y="150" text-anchor="middle" fill="#f44747" font-size="14" font-family="Consolas, monospace">False (Invalid)</text>
+</svg>

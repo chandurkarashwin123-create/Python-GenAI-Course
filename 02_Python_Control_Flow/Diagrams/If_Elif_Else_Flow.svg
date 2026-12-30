@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 270" width="740" height="270" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="740" height="270" rx="14" fill="#1e1e1e"/>
+  <text x="370" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">if-elif-else: Pehli Sach Shart Milte Hi Ruk Jata Hai</text>
+
+  <!-- Step 1 -->
+  <rect x="40" y="58" width="220" height="52" rx="8" fill="#252526" stroke="#f44747" stroke-width="2"/>
+  <text x="150" y="81" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">1. if age &lt; 13:</text>
+  <text x="150" y="99" text-anchor="middle" fill="#f44747" font-size="12">17 &lt; 13 -&gt; False (Skip)</text>
+
+  <line x1="150" y1="110" x2="150" y2="128" stroke="#888888" stroke-width="2"/>
+  <polygon points="145,126 150,134 155,126" fill="#888888"/>
+
+  <!-- Step 2 -->
+  <rect x="40" y="136" width="220" height="52" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="150" y="159" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">2. elif age &lt; 18:</text>
+  <text x="150" y="177" text-anchor="middle" fill="#4ec9b0" font-size="12">17 &lt; 18 -&gt; True (Match!)</text>
+
+  <!-- Match Arrow -->
+  <line x1="260" y1="162" x2="365" y2="162" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="365,156 377,162 365,168" fill="#4ec9b0"/>
+
+  <rect x="382" y="132" width="318" height="60" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="541" y="158" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">Output: "Aap ek Teenager hain."</text>
+  <text x="541" y="178" text-anchor="middle" fill="#cccccc" font-size="12">Neeche ka else check nahi hoga!</text>
+
+  <!-- Step 3 -->
+  <line x1="150" y1="188" x2="150" y2="204" stroke="#555555" stroke-width="2" stroke-dasharray="4,3"/>
+  <rect x="40" y="206" width="220" height="46" rx="8" fill="#252526" stroke="#555555" stroke-width="1.5"/>
+  <text x="150" y="227" text-anchor="middle" fill="#888888" font-size="13" font-family="Consolas, monospace">3. else:</text>
+  <text x="150" y="244" text-anchor="middle" fill="#888888" font-size="11">(Skip ho gaya)</text>
+</svg>

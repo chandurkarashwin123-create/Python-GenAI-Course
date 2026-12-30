@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="250" rx="14" fill="#1e1e1e"/>
+  <text x="380" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Virtual Environment: Har Project ka Alag Tiffin Box</text>
+
+  <rect x="30" y="58" width="210" height="165" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="135" y="84" text-anchor="middle" fill="#569cd6" font-size="15" font-weight="bold">Global Python</text>
+  <text x="135" y="106" text-anchor="middle" fill="#cccccc" font-size="12">Computer ka main Python</text>
+  <rect x="50" y="122" width="170" height="32" rx="6" fill="#1e1e1e" stroke="#3c3c3c"/>
+  <text x="135" y="143" text-anchor="middle" fill="#9cdcfe" font-size="12" font-family="Consolas, monospace">Base Libraries</text>
+  <text x="135" y="190" text-anchor="middle" fill="#858585" font-size="12">Isse saaf rakhna chahiye</text>
+
+  <rect x="275" y="58" width="210" height="165" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="380" y="84" text-anchor="middle" fill="#4ec9b0" font-size="15" font-weight="bold">Project A (venv_A)</text>
+  <text x="380" y="106" text-anchor="middle" fill="#cccccc" font-size="12">Alag Tiffin Box 1</text>
+  <rect x="295" y="122" width="170" height="32" rx="6" fill="#1e1e1e" stroke="#4ec9b0"/>
+  <text x="380" y="143" text-anchor="middle" fill="#ce9178" font-size="12" font-family="Consolas, monospace">pandas == 1.5</text>
+  <text x="380" y="190" text-anchor="middle" fill="#b5cea8" font-size="12">Apni alag libraries</text>
+
+  <rect x="520" y="58" width="210" height="165" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="625" y="84" text-anchor="middle" fill="#dcdcaa" font-size="15" font-weight="bold">Project B (venv_B)</text>
+  <text x="625" y="106" text-anchor="middle" fill="#cccccc" font-size="12">Alag Tiffin Box 2</text>
+  <rect x="540" y="122" width="170" height="32" rx="6" fill="#1e1e1e" stroke="#dcdcaa"/>
+  <text x="625" y="143" text-anchor="middle" fill="#ce9178" font-size="12" font-family="Consolas, monospace">pandas == 2.2</text>
+  <text x="625" y="190" text-anchor="middle" fill="#b5cea8" font-size="12">Dono mein koi takrav nahi!</text>
+</svg>

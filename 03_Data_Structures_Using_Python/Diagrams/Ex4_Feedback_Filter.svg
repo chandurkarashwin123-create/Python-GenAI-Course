@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="400" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">User Feedback Filter: .lower() aur Positive Count</text>
+
+  <!-- Step 1 -->
+  <rect x="30" y="68" width="220" height="114" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="140" y="94" text-anchor="middle" fill="#569cd6" font-size="14" font-weight="bold">1. Har Comment Lo</text>
+  <text x="140" y="124" text-anchor="middle" fill="#ce9178" font-size="13" font-family="Consolas, monospace">"Great service!"</text>
+  <text x="140" y="156" text-anchor="middle" fill="#cccccc" font-size="12">for comment in feedback</text>
+
+  <!-- Arrow 1 -->
+  <line x1="255" y1="125" x2="285" y2="125" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="283,119 295,125 283,131" fill="#4ec9b0"/>
+
+  <!-- Step 2 -->
+  <rect x="300" y="68" width="230" height="114" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="415" y="94" text-anchor="middle" fill="#dcdcaa" font-size="14" font-weight="bold">2. Small Letters mein Check</text>
+  <text x="415" y="124" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">"great" in comment.lower()</text>
+  <text x="415" y="156" text-anchor="middle" fill="#cccccc" font-size="12">"Great" aur "great" dono match</text>
+
+  <!-- Arrow 2 -->
+  <line x1="535" y1="125" x2="565" y2="125" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="563,119 575,125 563,131" fill="#4ec9b0"/>
+
+  <!-- Step 3 -->
+  <rect x="580" y="68" width="190" height="114" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="675" y="94" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">3. Ginti Badhao</text>
+  <text x="675" y="124" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="Consolas, monospace">count += 1</text>
+  <text x="675" y="156" text-anchor="middle" fill="#b5cea8" font-size="12">Positive Feedback Count!</text>
+</svg>

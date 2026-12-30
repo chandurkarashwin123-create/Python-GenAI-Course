@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 230" width="780" height="230" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="780" height="230" rx="14" fill="#1e1e1e"/>
+  <text x="390" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Student Grades Analysis: sum(), len(), max(), min()</text>
+
+  <!-- Input List -->
+  <rect x="130" y="56" width="520" height="48" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="390" y="86" text-anchor="middle" fill="#dcdcaa" font-size="16" font-weight="bold" font-family="Consolas, monospace">grades = [85, 92, 78, 90, 88]</text>
+
+  <!-- 3 Result Cards -->
+  <rect x="45" y="130" width="215" height="74" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2"/>
+  <text x="152" y="156" text-anchor="middle" fill="#c586c0" font-size="14" font-weight="bold">Average Marks</text>
+  <text x="152" y="182" text-anchor="middle" fill="#ffffff" font-size="14" font-family="Consolas, monospace">sum() / len() = 86.6</text>
+
+  <rect x="282" y="130" width="215" height="74" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="390" y="156" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">Highest Marks</text>
+  <text x="390" y="182" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold" font-family="Consolas, monospace">max(grades) = 92</text>
+
+  <rect x="520" y="130" width="215" height="74" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="627" y="156" text-anchor="middle" fill="#dcdcaa" font-size="14" font-weight="bold">Lowest Marks</text>
+  <text x="627" y="182" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold" font-family="Consolas, monospace">min(grades) = 78</text>
+</svg>

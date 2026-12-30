@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="400" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Tuple Badalne ka Workaround: tuple -&gt; list -&gt; tuple</text>
+
+  <!-- Step 1 -->
+  <rect x="35" y="70" width="210" height="110" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="140" y="98" text-anchor="middle" fill="#569cd6" font-size="14" font-weight="bold">1. Purana Tuple</text>
+  <text x="140" y="130" text-anchor="middle" fill="#dcdcaa" font-size="15" font-family="Consolas, monospace">(1, 2, 3)</text>
+  <text x="140" y="160" text-anchor="middle" fill="#cccccc" font-size="12">Seedha change nahi hoga</text>
+
+  <!-- Arrow 1 -->
+  <line x1="250" y1="125" x2="290" y2="125" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="288,119 300,125 288,131" fill="#4ec9b0"/>
+  <text x="275" y="110" text-anchor="middle" fill="#4ec9b0" font-size="11" font-family="Consolas, monospace">list()</text>
+
+  <!-- Step 2 -->
+  <rect x="305" y="70" width="200" height="110" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="405" y="98" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">2. List mein Badlo</text>
+  <text x="405" y="130" text-anchor="middle" fill="#dcdcaa" font-size="15" font-family="Consolas, monospace">[1, 2, 3]</text>
+  <text x="405" y="160" text-anchor="middle" fill="#b5cea8" font-size="12">Ab lst[1] = 20 karo!</text>
+
+  <!-- Arrow 2 -->
+  <line x1="510" y1="125" x2="550" y2="125" stroke="#c586c0" stroke-width="2.5"/>
+  <polygon points="548,119 560,125 548,131" fill="#c586c0"/>
+  <text x="535" y="110" text-anchor="middle" fill="#c586c0" font-size="11" font-family="Consolas, monospace">tuple()</text>
+
+  <!-- Step 3 -->
+  <rect x="565" y="70" width="200" height="110" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2"/>
+  <text x="665" y="98" text-anchor="middle" fill="#c586c0" font-size="14" font-weight="bold">3. Wapas Tuple</text>
+  <text x="665" y="130" text-anchor="middle" fill="#dcdcaa" font-size="15" font-family="Consolas, monospace">(1, 20, 3)</text>
+  <text x="665" y="160" text-anchor="middle" fill="#cccccc" font-size="12">Naya tuple taiyar!</text>
+</svg>

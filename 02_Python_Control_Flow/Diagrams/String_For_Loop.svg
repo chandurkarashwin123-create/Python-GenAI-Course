@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" width="720" height="230" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="720" height="230" rx="14" fill="#1e1e1e"/>
+  <text x="360" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">String par for Loop: Train ke Dabbe</text>
+  <text x="360" y="58" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">name = "Krish"   |   for ch in name: print(ch)</text>
+
+  <!-- Train Boxes -->
+  <rect x="75" y="85" width="90" height="65" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="120" y="116" text-anchor="middle" fill="#ce9178" font-size="18" font-family="Consolas, monospace" font-weight="bold">'K'</text>
+  <text x="120" y="138" text-anchor="middle" fill="#cccccc" font-size="11">Round 1</text>
+
+  <line x1="165" y1="117" x2="190" y2="117" stroke="#dcdcaa" stroke-width="2"/>
+  <polygon points="188,112 197,117 188,122" fill="#dcdcaa"/>
+
+  <rect x="197" y="85" width="90" height="65" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="242" y="116" text-anchor="middle" fill="#ce9178" font-size="18" font-family="Consolas, monospace" font-weight="bold">'r'</text>
+  <text x="242" y="138" text-anchor="middle" fill="#cccccc" font-size="11">Round 2</text>
+
+  <line x1="287" y1="117" x2="312" y2="117" stroke="#dcdcaa" stroke-width="2"/>
+  <polygon points="310,112 319,117 310,122" fill="#dcdcaa"/>
+
+  <rect x="319" y="85" width="90" height="65" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="364" y="116" text-anchor="middle" fill="#ce9178" font-size="18" font-family="Consolas, monospace" font-weight="bold">'i'</text>
+  <text x="364" y="138" text-anchor="middle" fill="#cccccc" font-size="11">Round 3</text>
+
+  <line x1="409" y1="117" x2="434" y2="117" stroke="#dcdcaa" stroke-width="2"/>
+  <polygon points="432,112 441,117 432,122" fill="#dcdcaa"/>
+
+  <rect x="441" y="85" width="90" height="65" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="486" y="116" text-anchor="middle" fill="#ce9178" font-size="18" font-family="Consolas, monospace" font-weight="bold">'s'</text>
+  <text x="486" y="138" text-anchor="middle" fill="#cccccc" font-size="11">Round 4</text>
+
+  <line x1="531" y1="117" x2="556" y2="117" stroke="#dcdcaa" stroke-width="2"/>
+  <polygon points="554,112 563,117 554,122" fill="#dcdcaa"/>
+
+  <rect x="563" y="85" width="90" height="65" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="608" y="116" text-anchor="middle" fill="#ce9178" font-size="18" font-family="Consolas, monospace" font-weight="bold">'h'</text>
+  <text x="608" y="138" text-anchor="middle" fill="#cccccc" font-size="11">Round 5</text>
+
+  <text x="360" y="185" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">Har round mein ek character ch variable mein aata hai (space bhi count hota hai!)</text>
+</svg>

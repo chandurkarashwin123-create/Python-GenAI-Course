@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 200" width="740" height="200" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="740" height="200" rx="14" fill="#1e1e1e"/>
+  <text x="370" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Typecasting: Ek Type se Doosre Type mein Badalna</text>
+
+  <rect x="36" y="68" width="170" height="90" rx="10" fill="#252526" stroke="#ce9178" stroke-width="2"/>
+  <text x="121" y="102" text-anchor="middle" fill="#ce9178" font-size="20" font-weight="bold" font-family="Consolas, monospace">"25"</text>
+  <text x="121" y="132" text-anchor="middle" fill="#cccccc" font-size="13">String (Text)</text>
+
+  <line x1="206" y1="96" x2="310" y2="96" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="308,90 318,96 308,102" fill="#4ec9b0"/>
+  <text x="262" y="84" text-anchor="middle" fill="#4ec9b0" font-size="13" font-family="Consolas, monospace">int("25")</text>
+
+  <line x1="318" y1="132" x2="214" y2="132" stroke="#dcdcaa" stroke-width="2.5"/>
+  <polygon points="216,126 206,132 216,138" fill="#dcdcaa"/>
+  <text x="262" y="154" text-anchor="middle" fill="#dcdcaa" font-size="13" font-family="Consolas, monospace">str(25)</text>
+
+  <rect x="320" y="68" width="170" height="90" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="405" y="102" text-anchor="middle" fill="#b5cea8" font-size="20" font-weight="bold" font-family="Consolas, monospace">25</text>
+  <text x="405" y="132" text-anchor="middle" fill="#cccccc" font-size="13">Integer (Number)</text>
+
+  <rect x="520" y="68" width="186" height="90" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2"/>
+  <text x="613" y="102" text-anchor="middle" fill="#b5cea8" font-size="15" font-weight="bold" font-family="Consolas, monospace">float(25) -&gt; 25.0</text>
+  <text x="613" y="134" text-anchor="middle" fill="#cccccc" font-size="13" font-family="Consolas, monospace">int(5.9) -&gt; 5</text>
+</svg>

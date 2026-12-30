@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" width="700" height="190" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="700" height="190" rx="14" fill="#1e1e1e"/>
+  <text x="350" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">String (str) = Aksharon ke Moti ki Mala</text>
+
+  <text x="120" y="112" text-anchor="middle" fill="#9cdcfe" font-size="16" font-family="Consolas, monospace">name =</text>
+  <text x="182" y="116" text-anchor="middle" fill="#ce9178" font-size="28" font-family="Consolas, monospace">"</text>
+
+  <rect x="205" y="76" width="54" height="54" rx="27" fill="#252526" stroke="#ce9178" stroke-width="2.5"/>
+  <text x="232" y="110" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold" font-family="Consolas, monospace">K</text>
+  <rect x="270" y="76" width="54" height="54" rx="27" fill="#252526" stroke="#ce9178" stroke-width="2.5"/>
+  <text x="297" y="110" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold" font-family="Consolas, monospace">r</text>
+  <rect x="335" y="76" width="54" height="54" rx="27" fill="#252526" stroke="#ce9178" stroke-width="2.5"/>
+  <text x="362" y="110" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold" font-family="Consolas, monospace">i</text>
+  <rect x="400" y="76" width="54" height="54" rx="27" fill="#252526" stroke="#ce9178" stroke-width="2.5"/>
+  <text x="427" y="110" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold" font-family="Consolas, monospace">s</text>
+  <rect x="465" y="76" width="54" height="54" rx="27" fill="#252526" stroke="#ce9178" stroke-width="2.5"/>
+  <text x="492" y="110" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold" font-family="Consolas, monospace">h</text>
+
+  <text x="538" y="116" text-anchor="middle" fill="#ce9178" font-size="28" font-family="Consolas, monospace">"</text>
+  <text x="350" y="164" text-anchor="middle" fill="#4ec9b0" font-size="13">Quotes (&apos;...&apos; ya "...") lagana zaroori hai</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300">
+  <defs>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: bold; }
+      .box-blue { fill: #252526; stroke: #569cd6; stroke-width: 2.5; rx: 12; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 12; }
+      .head-blue { fill: #569cd6; font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .head-green { fill: #4ec9b0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .sub { fill: #dcdcaa; font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; }
+    </style>
+  </defs>
+
+  <rect width="880" height="300" class="bg"/>
+  <text x="440" y="36" text-anchor="middle" class="title">Module vs Package (Pencil Box vs School Bag)</text>
+
+  <!-- Left: Module -->
+  <rect x="35" y="64" width="385" height="206" class="box-blue"/>
+  <text x="227" y="96" text-anchor="middle" class="head-blue">1. Module (Ek .py File)</text>
+  <text x="227" y="122" text-anchor="middle" class="sub">Pencil Box: pen, pencil rakhe hain</text>
+  <rect x="65" y="142" width="325" height="66" fill="#1e1e1e" stroke="#3c3c3c" stroke-width="1.5" rx="8"/>
+  <text x="227" y="168" text-anchor="middle" class="code">math.py</text>
+  <text x="227" y="192" text-anchor="middle" class="code">sqrt(), pi, pow()</text>
+  <text x="227" y="242" text-anchor="middle" class="hint">Import: import math</text>
+
+  <!-- Right: Package -->
+  <rect x="460" y="64" width="385" height="206" class="box-green"/>
+  <text x="652" y="96" text-anchor="middle" class="head-green">2. Package (Modules ka Folder)</text>
+  <text x="652" y="122" text-anchor="middle" class="sub">School Bag: kai boxes ek saath</text>
+  <rect x="490" y="142" width="325" height="66" fill="#1e1e1e" stroke="#3c3c3c" stroke-width="1.5" rx="8"/>
+  <text x="652" y="168" text-anchor="middle" class="code">package/  (Folder)</text>
+  <text x="652" y="192" text-anchor="middle" class="code">__init__.py, maths.py</text>
+  <text x="652" y="242" text-anchor="middle" class="hint">Import: from package import maths</text>
+</svg>

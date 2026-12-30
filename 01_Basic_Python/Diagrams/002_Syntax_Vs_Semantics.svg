@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="380" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Syntax vs Semantics ka Farq</text>
+
+  <rect x="34" y="58" width="330" height="136" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="199" y="86" text-anchor="middle" fill="#569cd6" font-size="16" font-weight="bold">Syntax (Likhne ke Niyam)</text>
+  <text x="199" y="114" text-anchor="middle" fill="#cccccc" font-size="13">Grammar sahi honi chahiye</text>
+  <text x="199" y="142" text-anchor="middle" fill="#4ec9b0" font-size="13" font-family="Consolas, monospace">print("Hello")  [Sahi]</text>
+  <text x="199" y="166" text-anchor="middle" fill="#f44747" font-size="13" font-family="Consolas, monospace">print("Hello)   [SyntaxError]</text>
+
+  <rect x="396" y="58" width="330" height="136" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="561" y="86" text-anchor="middle" fill="#dcdcaa" font-size="16" font-weight="bold">Semantics (Asli Matlab)</text>
+  <text x="561" y="114" text-anchor="middle" fill="#cccccc" font-size="13">Code chalne par kya kaam karega</text>
+  <text x="561" y="142" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">total = 50 + 30  # 80</text>
+  <text x="561" y="166" text-anchor="middle" fill="#b5cea8" font-size="12">Dono numbers ko jodna</text>
+</svg>

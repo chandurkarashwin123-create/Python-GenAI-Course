@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="720" height="250" rx="14" fill="#1e1e1e"/>
+  <text x="360" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">range(start, stop, step): Aage Chhalang vs Ulta Countdown</text>
+
+  <!-- Left Box: Forward Step -->
+  <rect x="30" y="60" width="315" height="160" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="187" y="88" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">Aage Chhalang (+2 Step)</text>
+  <text x="187" y="112" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">range(1, 10, 2)</text>
+  <text x="187" y="144" text-anchor="middle" fill="#dcdcaa" font-size="14" font-family="Consolas, monospace">1  -&gt;  3  -&gt;  5  -&gt;  7  -&gt;  9</text>
+  <text x="187" y="172" text-anchor="middle" fill="#cccccc" font-size="12">Har baar +2 jodega</text>
+  <text x="187" y="194" text-anchor="middle" fill="#f44747" font-size="12">10 (stop) par ruk jayega</text>
+
+  <!-- Right Box: Backward Step -->
+  <rect x="375" y="60" width="315" height="160" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2"/>
+  <text x="532" y="88" text-anchor="middle" fill="#c586c0" font-size="14" font-weight="bold">Ulta Countdown (-2 Step)</text>
+  <text x="532" y="112" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">range(10, 1, -2)</text>
+  <text x="532" y="144" text-anchor="middle" fill="#dcdcaa" font-size="14" font-family="Consolas, monospace">10 -&gt;  8  -&gt;  6  -&gt;  4  -&gt;  2</text>
+  <text x="532" y="172" text-anchor="middle" fill="#cccccc" font-size="12">Har baar -2 ghatayega</text>
+  <text x="532" y="194" text-anchor="middle" fill="#f44747" font-size="12">1 (stop) par ruk jayega</text>
+</svg>

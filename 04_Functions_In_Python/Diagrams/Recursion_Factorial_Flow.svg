@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="210" viewBox="0 0 820 210" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4ec9b0"/>
+    </marker>
+    <marker id="arrow-yellow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#dcdcaa"/>
+    </marker>
+  </defs>
+  <rect width="820" height="210" rx="14" fill="#1e1e1e"/>
+  <text x="410" y="32" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Recursion: factorial(3) khud ko kaise call karta hai?</text>
+
+  <rect x="28" y="64" width="160" height="106" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2.5"/>
+  <text x="108" y="96" text-anchor="middle" fill="#dcdcaa" font-size="14" font-family="Consolas, monospace">factorial(3)</text>
+  <text x="108" y="124" text-anchor="middle" fill="#ffffff" font-size="13" font-family="Consolas, monospace">3 * fact(2)</text>
+  <text x="108" y="152" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">= 6</text>
+
+  <line x1="194" y1="117" x2="226" y2="117" stroke="#9cdcfe" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="232" y="64" width="160" height="106" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2.5"/>
+  <text x="312" y="96" text-anchor="middle" fill="#dcdcaa" font-size="14" font-family="Consolas, monospace">factorial(2)</text>
+  <text x="312" y="124" text-anchor="middle" fill="#ffffff" font-size="13" font-family="Consolas, monospace">2 * fact(1)</text>
+  <text x="312" y="152" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">= 2</text>
+
+  <line x1="398" y1="117" x2="430" y2="117" stroke="#9cdcfe" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="436" y="64" width="160" height="106" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2.5"/>
+  <text x="516" y="96" text-anchor="middle" fill="#dcdcaa" font-size="14" font-family="Consolas, monospace">factorial(1)</text>
+  <text x="516" y="124" text-anchor="middle" fill="#ffffff" font-size="13" font-family="Consolas, monospace">1 * fact(0)</text>
+  <text x="516" y="152" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">= 1</text>
+
+  <line x1="602" y1="117" x2="634" y2="117" stroke="#9cdcfe" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="640" y="64" width="152" height="106" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2.5"/>
+  <text x="716" y="96" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">Base Case</text>
+  <text x="716" y="124" text-anchor="middle" fill="#ffffff" font-size="13" font-family="Consolas, monospace">n == 0</text>
+  <text x="716" y="152" text-anchor="middle" fill="#ce9178" font-size="13" font-weight="bold">return 1</text>
+</svg>

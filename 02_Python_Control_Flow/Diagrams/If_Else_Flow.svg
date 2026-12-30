@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 240" width="700" height="240" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="700" height="240" rx="14" fill="#1e1e1e"/>
+  <text x="350" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">if-else: Hamesha Dono mein se Ek Rasta Chalega</text>
+
+  <!-- Condition Box -->
+  <rect x="40" y="92" width="190" height="72" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="135" y="122" text-anchor="middle" fill="#9cdcfe" font-size="14" font-family="Consolas, monospace">if age &gt;= 18:</text>
+  <text x="135" y="144" text-anchor="middle" fill="#cccccc" font-size="12">age = 16 (False)</text>
+
+  <!-- True Branch -->
+  <line x1="230" y1="112" x2="358" y2="80" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="356,74 368,78 359,86" fill="#4ec9b0"/>
+  <text x="294" y="82" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">True -&gt; if</text>
+
+  <rect x="372" y="52" width="288" height="58" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="516" y="77" text-anchor="middle" fill="#4ec9b0" font-size="13" font-weight="bold">if Block Chalega</text>
+  <text x="516" y="97" text-anchor="middle" fill="#ce9178" font-size="12" font-family="Consolas, monospace">"Eligible hain."</text>
+
+  <!-- False Branch -->
+  <line x1="230" y1="146" x2="358" y2="178" stroke="#dcdcaa" stroke-width="2.5"/>
+  <polygon points="359,172 368,180 356,184" fill="#dcdcaa"/>
+  <text x="294" y="186" text-anchor="middle" fill="#dcdcaa" font-size="13" font-weight="bold">False -&gt; else</text>
+
+  <rect x="372" y="148" width="288" height="58" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="516" y="173" text-anchor="middle" fill="#dcdcaa" font-size="13" font-weight="bold">else Block Chalega</text>
+  <text x="516" y="193" text-anchor="middle" fill="#ce9178" font-size="12" font-family="Consolas, monospace">"Nabalig hain (vote nahi)."</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="380" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Variable Naming Rules: Sahi vs Galat Naam</text>
+
+  <rect x="34" y="58" width="330" height="136" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="199" y="86" text-anchor="middle" fill="#4ec9b0" font-size="15" font-weight="bold">Sahi Naam (Valid)</text>
+  <text x="199" y="116" text-anchor="middle" fill="#9cdcfe" font-size="14" font-family="Consolas, monospace">first_name = "Ram"</text>
+  <text x="199" y="142" text-anchor="middle" fill="#9cdcfe" font-size="14" font-family="Consolas, monospace">age_2 = 25</text>
+  <text x="199" y="174" text-anchor="middle" fill="#b5cea8" font-size="12">Letter ya _ se shuru, beech mein _ allowed</text>
+
+  <rect x="396" y="58" width="330" height="136" rx="10" fill="#252526" stroke="#f44747" stroke-width="2"/>
+  <text x="561" y="86" text-anchor="middle" fill="#f44747" font-size="15" font-weight="bold">Galat Naam (SyntaxError)</text>
+  <text x="561" y="116" text-anchor="middle" fill="#ce9178" font-size="13" font-family="Consolas, monospace">2age = 25       (Number se shuru)</text>
+  <text x="561" y="142" text-anchor="middle" fill="#ce9178" font-size="13" font-family="Consolas, monospace">my-name = "Ram" (- ya @ mana hai)</text>
+  <text x="561" y="174" text-anchor="middle" fill="#f44747" font-size="12">Space, -, @ ya shuru mein number nahi</text>
+</svg>

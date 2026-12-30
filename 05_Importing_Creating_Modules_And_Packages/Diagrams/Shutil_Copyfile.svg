@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: bold; }
+      .box-blue { fill: #252526; stroke: #569cd6; stroke-width: 2.5; rx: 10; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 10; }
+      .lbl { fill: #dcdcaa; font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; }
+      .fn { fill: #4fc1ff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; font-weight: bold; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; }
+      .line { stroke: #9cdcfe; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="880" height="220" class="bg"/>
+  <text x="440" y="36" text-anchor="middle" class="title">shutil.copyfile() — Python ki Photocopy Machine</text>
+
+  <rect x="45" y="74" width="230" height="106" class="box-blue"/>
+  <text x="160" y="104" text-anchor="middle" class="lbl">Source File</text>
+  <text x="160" y="134" text-anchor="middle" class="code">source.txt</text>
+  <text x="160" y="162" text-anchor="middle" class="hint">"Hello World"</text>
+
+  <line x1="285" y1="127" x2="585" y2="127" class="line"/>
+  <text x="435" y="110" text-anchor="middle" class="fn">shutil.copyfile("source.txt", "destination.txt")</text>
+  <text x="435" y="152" text-anchor="middle" class="hint">Saara content copy ho gaya</text>
+
+  <rect x="595" y="74" width="240" height="106" class="box-green"/>
+  <text x="715" y="104" text-anchor="middle" class="lbl">Destination File</text>
+  <text x="715" y="134" text-anchor="middle" class="code">destination.txt</text>
+  <text x="715" y="162" text-anchor="middle" class="hint">"Hello World" (Exact Copy)</text>
+</svg>

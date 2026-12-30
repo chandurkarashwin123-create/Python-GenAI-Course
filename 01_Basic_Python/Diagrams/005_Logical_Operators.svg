@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="380" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Logical Operators: and, or, not</text>
+
+  <rect x="28" y="60" width="220" height="130" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="138" y="88" text-anchor="middle" fill="#4ec9b0" font-size="16" font-weight="bold">and</text>
+  <text x="138" y="116" text-anchor="middle" fill="#cccccc" font-size="13">Dono True hone chahiye</text>
+  <text x="138" y="146" text-anchor="middle" fill="#b5cea8" font-size="13" font-family="Consolas, monospace">True and True -&gt; True</text>
+  <text x="138" y="168" text-anchor="middle" fill="#f44747" font-size="13" font-family="Consolas, monospace">True and False -&gt; False</text>
+
+  <rect x="270" y="60" width="220" height="130" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="380" y="88" text-anchor="middle" fill="#569cd6" font-size="16" font-weight="bold">or</text>
+  <text x="380" y="116" text-anchor="middle" fill="#cccccc" font-size="13">Ek bhi True ho to kaafi</text>
+  <text x="380" y="146" text-anchor="middle" fill="#b5cea8" font-size="13" font-family="Consolas, monospace">True or False -&gt; True</text>
+  <text x="380" y="168" text-anchor="middle" fill="#f44747" font-size="13" font-family="Consolas, monospace">False or False -&gt; False</text>
+
+  <rect x="512" y="60" width="220" height="130" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="622" y="88" text-anchor="middle" fill="#dcdcaa" font-size="16" font-weight="bold">not</text>
+  <text x="622" y="116" text-anchor="middle" fill="#cccccc" font-size="13">Jawab ko ulta kar de</text>
+  <text x="622" y="146" text-anchor="middle" fill="#f44747" font-size="13" font-family="Consolas, monospace">not True  -&gt; False</text>
+  <text x="622" y="168" text-anchor="middle" fill="#b5cea8" font-size="13" font-family="Consolas, monospace">not False -&gt; True</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="720" height="260" rx="14" fill="#1e1e1e"/>
+  <text x="360" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">while Loop Kaise Kaam Karta Hai?</text>
+
+  <!-- Start Box -->
+  <rect x="30" y="95" width="130" height="58" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2"/>
+  <text x="95" y="120" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">count = 0</text>
+  <text x="95" y="140" text-anchor="middle" fill="#cccccc" font-size="11">Shuruat</text>
+
+  <line x1="160" y1="124" x2="205" y2="124" stroke="#cccccc" stroke-width="2"/>
+  <polygon points="203,118 214,124 203,130" fill="#cccccc"/>
+
+  <!-- Condition Box -->
+  <rect x="215" y="88" width="190" height="72" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="310" y="118" text-anchor="middle" fill="#9cdcfe" font-size="14" font-family="Consolas, monospace">while count &lt; 5:</text>
+  <text x="310" y="140" text-anchor="middle" fill="#cccccc" font-size="12">Shart check karo</text>
+
+  <!-- True Branch -->
+  <line x1="405" y1="108" x2="465" y2="85" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="462,79 474,82 466,90" fill="#4ec9b0"/>
+  <text x="435" y="82" text-anchor="middle" fill="#4ec9b0" font-size="12" font-weight="bold">True</text>
+
+  <rect x="475" y="52" width="215" height="70" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="582" y="78" text-anchor="middle" fill="#ce9178" font-size="13" font-family="Consolas, monospace">print(count)</text>
+  <text x="582" y="98" text-anchor="middle" fill="#9cdcfe" font-size="13" font-family="Consolas, monospace">count = count + 1</text>
+  <text x="582" y="115" text-anchor="middle" fill="#cccccc" font-size="11">Counter badhana zaroori hai!</text>
+
+  <!-- Loop Back Arrow -->
+  <path d="M 582 52 L 582 42 L 310 42 L 310 80" fill="none" stroke="#4ec9b0" stroke-width="2" stroke-dasharray="5,4"/>
+  <polygon points="304,78 310,88 316,78" fill="#4ec9b0"/>
+  <text x="445" y="56" text-anchor="middle" fill="#4ec9b0" font-size="11">Wapas shart check karo</text>
+
+  <!-- False Branch -->
+  <line x1="405" y1="142" x2="465" y2="178" stroke="#f44747" stroke-width="2.5"/>
+  <polygon points="466,172 474,183 460,182" fill="#f44747"/>
+  <text x="432" y="176" text-anchor="middle" fill="#f44747" font-size="12" font-weight="bold">False</text>
+
+  <rect x="475" y="158" width="215" height="62" rx="10" fill="#252526" stroke="#f44747" stroke-width="2"/>
+  <text x="582" y="185" text-anchor="middle" fill="#f44747" font-size="14" font-weight="bold">Loop Ruk Jayega!</text>
+  <text x="582" y="206" text-anchor="middle" fill="#cccccc" font-size="12">count = 5 par (5 &lt; 5 False)</text>
+</svg>

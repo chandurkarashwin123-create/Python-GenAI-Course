@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <style>
+      .bg { fill: #1e1e1e; rx: 14; }
+      .title { fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: bold; }
+      .box-blue { fill: #252526; stroke: #569cd6; stroke-width: 2.5; rx: 10; }
+      .box-purple { fill: #252526; stroke: #c586c0; stroke-width: 2.5; rx: 10; }
+      .box-green { fill: #252526; stroke: #4ec9b0; stroke-width: 2.5; rx: 10; }
+      .lbl { fill: #dcdcaa; font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: bold; }
+      .code { fill: #ffffff; font-family: Consolas, 'Courier New', monospace; font-size: 14px; }
+      .hint { fill: #b5cea8; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; }
+      .line { stroke: #9cdcfe; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="880" height="220" class="bg"/>
+  <text x="440" y="36" text-anchor="middle" class="title">re.search() — Text mein Pehla Pattern Dhoondhna</text>
+
+  <rect x="35" y="74" width="245" height="106" class="box-blue"/>
+  <text x="157" y="104" text-anchor="middle" class="lbl">1. Input Text</text>
+  <text x="157" y="134" text-anchor="middle" class="code">"There are 123 apples 456"</text>
+  <text x="157" y="162" text-anchor="middle" class="hint">Isme 2 numbers hain</text>
+
+  <line x1="288" y1="127" x2="340" y2="127" class="line"/>
+
+  <rect x="348" y="74" width="215" height="106" class="box-purple"/>
+  <text x="455" y="104" text-anchor="middle" class="lbl">2. Jaasoos (Pattern)</text>
+  <text x="455" y="134" text-anchor="middle" class="code">re.search(r"\d+", text)</text>
+  <text x="455" y="162" text-anchor="middle" class="hint">\d+ = lagataar digits</text>
+
+  <line x1="571" y1="127" x2="623" y2="127" class="line"/>
+
+  <rect x="631" y="74" width="214" height="106" class="box-green"/>
+  <text x="738" y="104" text-anchor="middle" class="lbl">3. Pehla Match</text>
+  <text x="738" y="134" text-anchor="middle" class="code">match.group() --&gt; "123"</text>
+  <text x="738" y="162" text-anchor="middle" class="hint">456 par nahi jaata</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="250" rx="14" fill="#1e1e1e"/>
+  <text x="380" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">List Indexing: Positive (0 se) aur Negative (-1 se)</text>
+
+  <!-- Positive Index Label -->
+  <text x="380" y="68" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">Positive Index (Aage se: 0 se shuru)</text>
+  <text x="155" y="92" text-anchor="middle" fill="#4ec9b0" font-size="16" font-weight="bold" font-family="Consolas, monospace">[0]</text>
+  <text x="305" y="92" text-anchor="middle" fill="#4ec9b0" font-size="16" font-weight="bold" font-family="Consolas, monospace">[1]</text>
+  <text x="455" y="92" text-anchor="middle" fill="#4ec9b0" font-size="16" font-weight="bold" font-family="Consolas, monospace">[2]</text>
+  <text x="605" y="92" text-anchor="middle" fill="#4ec9b0" font-size="16" font-weight="bold" font-family="Consolas, monospace">[3]</text>
+
+  <!-- List Boxes -->
+  <rect x="90" y="104" width="130" height="58" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="155" y="138" text-anchor="middle" fill="#ce9178" font-size="16" font-family="Consolas, monospace">"apple"</text>
+
+  <rect x="240" y="104" width="130" height="58" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="305" y="138" text-anchor="middle" fill="#ce9178" font-size="16" font-family="Consolas, monospace">"banana"</text>
+
+  <rect x="390" y="104" width="130" height="58" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="455" y="138" text-anchor="middle" fill="#ce9178" font-size="16" font-family="Consolas, monospace">"cherry"</text>
+
+  <rect x="540" y="104" width="130" height="58" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="605" y="138" text-anchor="middle" fill="#ce9178" font-size="16" font-family="Consolas, monospace">"mango"</text>
+
+  <!-- Negative Index Label -->
+  <text x="155" y="190" text-anchor="middle" fill="#dcdcaa" font-size="16" font-weight="bold" font-family="Consolas, monospace">[-4]</text>
+  <text x="305" y="190" text-anchor="middle" fill="#dcdcaa" font-size="16" font-weight="bold" font-family="Consolas, monospace">[-3]</text>
+  <text x="455" y="190" text-anchor="middle" fill="#dcdcaa" font-size="16" font-weight="bold" font-family="Consolas, monospace">[-2]</text>
+  <text x="605" y="190" text-anchor="middle" fill="#dcdcaa" font-size="16" font-weight="bold" font-family="Consolas, monospace">[-1]</text>
+  <text x="380" y="220" text-anchor="middle" fill="#dcdcaa" font-size="14" font-weight="bold">Negative Index (Peeche se: -1 matlab aakhri item)</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 210" width="700" height="210" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="700" height="210" rx="14" fill="#1e1e1e"/>
+  <text x="350" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Variable = Label Wala Dabba</text>
+
+  <rect x="40" y="72" width="210" height="90" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="145" y="105" text-anchor="middle" fill="#9cdcfe" font-size="18" font-family="Consolas, monospace">a = 100</text>
+  <text x="145" y="136" text-anchor="middle" fill="#cccccc" font-size="13">Python mein value store karna</text>
+
+  <line x1="250" y1="117" x2="330" y2="117" stroke="#4ec9b0" stroke-width="2.5"/>
+  <polygon points="328,111 338,117 328,123" fill="#4ec9b0"/>
+
+  <rect x="340" y="62" width="310" height="110" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <rect x="360" y="80" width="110" height="34" rx="6" fill="#1e1e1e" stroke="#dcdcaa"/>
+  <text x="415" y="102" text-anchor="middle" fill="#dcdcaa" font-size="14" font-weight="bold">Label: a</text>
+  <rect x="495" y="80" width="130" height="64" rx="8" fill="#1e1e1e" stroke="#4ec9b0"/>
+  <text x="560" y="118" text-anchor="middle" fill="#b5cea8" font-size="22" font-weight="bold" font-family="Consolas, monospace">100</text>
+  <text x="415" y="144" text-anchor="middle" fill="#858585" font-size="12">Memory mein dabba</text>
+</svg>

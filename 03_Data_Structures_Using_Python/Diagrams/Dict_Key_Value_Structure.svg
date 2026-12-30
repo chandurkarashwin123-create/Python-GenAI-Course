@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 240" width="740" height="240" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="740" height="240" rx="14" fill="#1e1e1e"/>
+  <text x="370" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Dictionary Structure: Unique Key -&gt; Value Pairs</text>
+
+  <!-- Column Headers -->
+  <text x="200" y="68" text-anchor="middle" fill="#569cd6" font-size="15" font-weight="bold">Key (Unique Address)</text>
+  <text x="530" y="68" text-anchor="middle" fill="#4ec9b0" font-size="15" font-weight="bold">Value (Asli Data)</text>
+
+  <!-- Row 1 -->
+  <rect x="90" y="82" width="220" height="40" rx="8" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="200" y="107" text-anchor="middle" fill="#9cdcfe" font-size="15" font-family="Consolas, monospace">"name"</text>
+  <line x1="316" y1="102" x2="404" y2="102" stroke="#dcdcaa" stroke-width="2.5"/>
+  <polygon points="402,96 414,102 402,108" fill="#dcdcaa"/>
+  <rect x="420" y="82" width="220" height="40" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="530" y="107" text-anchor="middle" fill="#ce9178" font-size="15" font-family="Consolas, monospace">"Ram"</text>
+
+  <!-- Row 2 -->
+  <rect x="90" y="132" width="220" height="40" rx="8" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="200" y="157" text-anchor="middle" fill="#9cdcfe" font-size="15" font-family="Consolas, monospace">"age"</text>
+  <line x1="316" y1="152" x2="404" y2="152" stroke="#dcdcaa" stroke-width="2.5"/>
+  <polygon points="402,146 414,152 402,158" fill="#dcdcaa"/>
+  <rect x="420" y="132" width="220" height="40" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="530" y="157" text-anchor="middle" fill="#b5cea8" font-size="15" font-family="Consolas, monospace">25</text>
+
+  <!-- Row 3 -->
+  <rect x="90" y="182" width="220" height="40" rx="8" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="200" y="207" text-anchor="middle" fill="#9cdcfe" font-size="15" font-family="Consolas, monospace">"grade"</text>
+  <line x1="316" y1="202" x2="404" y2="202" stroke="#dcdcaa" stroke-width="2.5"/>
+  <polygon points="402,196 414,202 402,208" fill="#dcdcaa"/>
+  <rect x="420" y="182" width="220" height="40" rx="8" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="530" y="207" text-anchor="middle" fill="#ce9178" font-size="15" font-family="Consolas, monospace">"A"</text>
+</svg>

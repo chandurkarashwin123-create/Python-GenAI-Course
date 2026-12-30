@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 220" width="740" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="740" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="370" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Indentation: 4 Spaces se Code Block Banta Hai</text>
+
+  <rect x="40" y="58" width="660" height="136" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="70" y="92" fill="#9cdcfe" font-size="15" font-family="Consolas, monospace">if age &gt;= 18:</text>
+  <text x="380" y="92" fill="#cccccc" font-size="13">(Colon &apos;:&apos; ke baad andar ka block shuru)</text>
+
+  <rect x="70" y="108" width="48" height="24" rx="4" fill="#3c3c3c" stroke="#4ec9b0"/>
+  <text x="94" y="125" text-anchor="middle" fill="#4ec9b0" font-size="12" font-family="Consolas, monospace">4 sp</text>
+  <text x="128" y="125" fill="#ce9178" font-size="15" font-family="Consolas, monospace">print("Adult")</text>
+  <text x="380" y="125" fill="#4ec9b0" font-size="13">Sirf tab chalega jab shart True ho</text>
+
+  <text x="70" y="168" fill="#dcdcaa" font-size="15" font-family="Consolas, monospace">print("Done")</text>
+  <text x="380" y="168" fill="#dcdcaa" font-size="13">0 spaces = Block ke bahar (hamesha chalega)</text>
+</svg>

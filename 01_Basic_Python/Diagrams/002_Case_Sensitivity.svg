@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 210" width="720" height="210" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="720" height="210" rx="14" fill="#1e1e1e"/>
+  <text x="360" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Case Sensitivity: Chhota aur Bada Akshar Alag Hai</text>
+
+  <rect x="40" y="62" width="260" height="112" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="170" y="92" text-anchor="middle" fill="#9cdcfe" font-size="16" font-family="Consolas, monospace">name = "Ashwin"</text>
+  <text x="170" y="122" text-anchor="middle" fill="#cccccc" font-size="13">Chhota &apos;n&apos; = Dabba 1</text>
+  <text x="170" y="152" text-anchor="middle" fill="#ce9178" font-size="14" font-weight="bold">"Ashwin"</text>
+
+  <text x="360" y="122" text-anchor="middle" fill="#f44747" font-size="22" font-weight="bold">!=</text>
+
+  <rect x="420" y="62" width="260" height="112" rx="10" fill="#252526" stroke="#c586c0" stroke-width="2"/>
+  <text x="550" y="92" text-anchor="middle" fill="#9cdcfe" font-size="16" font-family="Consolas, monospace">Name = "Rahul"</text>
+  <text x="550" y="122" text-anchor="middle" fill="#cccccc" font-size="13">Bada &apos;N&apos; = Dabba 2</text>
+  <text x="550" y="152" text-anchor="middle" fill="#ce9178" font-size="14" font-weight="bold">"Rahul"</text>
+</svg>

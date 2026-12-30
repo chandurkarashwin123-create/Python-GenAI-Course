@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" width="700" height="200" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="700" height="200" rx="14" fill="#1e1e1e"/>
+  <text x="350" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Boolean (bool): Bijli ka Switch (Sirf 2 Values)</text>
+
+  <rect x="50" y="62" width="270" height="106" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2.5"/>
+  <text x="185" y="94" text-anchor="middle" fill="#4ec9b0" font-size="20" font-weight="bold" font-family="Consolas, monospace">True</text>
+  <text x="185" y="124" text-anchor="middle" fill="#cccccc" font-size="14">Switch ON (Haan / Sach)</text>
+  <text x="185" y="148" text-anchor="middle" fill="#b5cea8" font-size="12">Pehla akshar &apos;T&apos; capital zaroori</text>
+
+  <rect x="380" y="62" width="270" height="106" rx="10" fill="#252526" stroke="#f44747" stroke-width="2.5"/>
+  <text x="515" y="94" text-anchor="middle" fill="#f44747" font-size="20" font-weight="bold" font-family="Consolas, monospace">False</text>
+  <text x="515" y="124" text-anchor="middle" fill="#cccccc" font-size="14">Switch OFF (Na / Jhooth)</text>
+  <text x="515" y="148" text-anchor="middle" fill="#ce9178" font-size="12">Pehla akshar &apos;F&apos; capital zaroori</text>
+</svg>

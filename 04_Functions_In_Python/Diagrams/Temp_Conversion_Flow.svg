@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9cdcfe"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4ec9b0"/>
+    </marker>
+    <marker id="arrow-yellow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#dcdcaa"/>
+    </marker>
+  </defs>
+  <rect width="820" height="220" rx="14" fill="#1e1e1e"/>
+  <text x="410" y="32" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Temperature Converter: Celsius &lt;-&gt; Fahrenheit</text>
+
+  <rect x="30" y="72" width="210" height="100" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2.5"/>
+  <text x="135" y="104" text-anchor="middle" fill="#dcdcaa" font-size="15" font-weight="bold">Input (temp, unit)</text>
+  <text x="135" y="134" text-anchor="middle" fill="#ffffff" font-size="13" font-family="Consolas, monospace">(25, "C") ya (77, "F")</text>
+
+  <line x1="240" y1="104" x2="365" y2="78" stroke="#4ec9b0" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <text x="302" y="78" text-anchor="middle" fill="#4ec9b0" font-size="12" font-weight="bold">unit == "C"</text>
+
+  <rect x="372" y="50" width="415" height="64" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2.5"/>
+  <text x="580" y="76" text-anchor="middle" fill="#ffffff" font-size="14" font-family="Consolas, monospace">(temp * 9/5) + 32  --&gt;  77.0 F</text>
+  <text x="580" y="100" text-anchor="middle" fill="#b5cea8" font-size="12">Celsius ko Fahrenheit mein badla</text>
+
+  <line x1="240" y1="142" x2="365" y2="168" stroke="#dcdcaa" stroke-width="2.5" marker-end="url(#arrow-yellow)"/>
+  <text x="302" y="174" text-anchor="middle" fill="#dcdcaa" font-size="12" font-weight="bold">unit == "F"</text>
+
+  <rect x="372" y="132" width="415" height="64" rx="10" fill="#252526" stroke="#dcdcaa" stroke-width="2.5"/>
+  <text x="580" y="158" text-anchor="middle" fill="#ffffff" font-size="14" font-family="Consolas, monospace">(temp - 32) * 5/9  --&gt;  25.0 C</text>
+  <text x="580" y="182" text-anchor="middle" fill="#b5cea8" font-size="12">Fahrenheit ko Celsius mein badla</text>
+</svg>

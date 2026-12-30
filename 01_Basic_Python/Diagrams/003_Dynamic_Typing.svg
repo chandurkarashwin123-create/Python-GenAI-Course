@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="200" rx="14" fill="#1e1e1e"/>
+  <text x="380" y="34" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">Dynamic Typing: Ek hi Variable ka Type Badal Sakta Hai</text>
+
+  <rect x="34" y="64" width="200" height="100" rx="10" fill="#252526" stroke="#569cd6" stroke-width="2"/>
+  <text x="134" y="96" text-anchor="middle" fill="#9cdcfe" font-size="15" font-family="Consolas, monospace">value = 10</text>
+  <text x="134" y="132" text-anchor="middle" fill="#569cd6" font-size="14" font-weight="bold">Type: int</text>
+
+  <line x1="234" y1="114" x2="270" y2="114" stroke="#858585" stroke-width="2.5"/>
+  <polygon points="268,108 278,114 268,120" fill="#858585"/>
+
+  <rect x="280" y="64" width="200" height="100" rx="10" fill="#252526" stroke="#ce9178" stroke-width="2"/>
+  <text x="380" y="96" text-anchor="middle" fill="#9cdcfe" font-size="15" font-family="Consolas, monospace">value = "Hello"</text>
+  <text x="380" y="132" text-anchor="middle" fill="#ce9178" font-size="14" font-weight="bold">Type: str</text>
+
+  <line x1="480" y1="114" x2="516" y2="114" stroke="#858585" stroke-width="2.5"/>
+  <polygon points="514,108 524,114 514,120" fill="#858585"/>
+
+  <rect x="526" y="64" width="200" height="100" rx="10" fill="#252526" stroke="#4ec9b0" stroke-width="2"/>
+  <text x="626" y="96" text-anchor="middle" fill="#9cdcfe" font-size="15" font-family="Consolas, monospace">value = 3.14</text>
+  <text x="626" y="132" text-anchor="middle" fill="#4ec9b0" font-size="14" font-weight="bold">Type: float</text>
+</svg>
